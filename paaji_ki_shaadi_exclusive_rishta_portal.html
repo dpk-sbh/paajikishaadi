@@ -1,0 +1,2160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paaji ki shaadi — Indore's #1 Impossible Rishta Portal for Amrik Singh</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            maroon: {
+              950: '#2E0711',
+              900: '#4A0D1D',
+              800: '#631429',
+              700: '#7D1B35',
+              600: '#9B2343',
+            },
+            gold: {
+              300: '#FCD34D',
+              400: '#FBBF24',
+              500: '#F59E0B',
+              600: '#D97706',
+            },
+            cream: {
+              50: '#FFFDF9',
+              100: '#FDF8EE',
+              200: '#F8EEDB',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FDF8EE;
+      background-image: radial-gradient(#F59E0B22 1px, transparent 1px), radial-gradient(#63142914 1px, #FDF8EE 1px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Sticker Drop Shadow */
+    .sticker-shadow {
+      filter: drop-shadow(0 6px 12px rgba(46, 7, 17, 0.18));
+    }
+
+    /* Swipe Card Physics */
+    .swipe-card {
+      touch-action: none;
+      user-select: none;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+      will-change: transform;
+    }
+    .swipe-card.dragging {
+      transition: none !important;
+    }
+
+    /* Stamp Animations */
+    @keyframes stampSlam {
+      0% { transform: scale(2.6) rotate(-18deg); opacity: 0; }
+      60% { transform: scale(0.92) rotate(-12deg); opacity: 1; }
+      100% { transform: scale(1) rotate(-12deg); opacity: 1; }
+    }
+    .animate-stamp {
+      animation: stampSlam 0.38s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-6px) rotate(2deg); }
+    }
+    .animate-float {
+      animation: floatSlow 3.5s ease-in-out infinite;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: #FDF8EE; }
+    ::-webkit-scrollbar-thumb { background: #D4A373; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #631429; }
+
+    /* Marigold Banner Pattern */
+    .toran-border {
+      background-image: repeating-linear-gradient(
+        90deg,
+        #F59E0B 0px,
+        #F59E0B 14px,
+        #DC2626 14px,
+        #DC2626 28px,
+        #15803D 28px,
+        #15803D 42px
+      );
+    }
+  </style>
+</head>
+<body class="text-stone-900 min-h-screen flex flex-col">
+
+  <!-- Decorative Wedding Toran Strip -->
+  <div class="h-2 w-full toran-border"></div>
+
+  <!-- Top Navigation Header -->
+  <header class="sticky top-0 z-40 bg-cream-50/95 backdrop-blur-md border-b border-amber-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+      <!-- Brand Logo (Custom Chibi Sikh Groom SVG) -->
+      <div class="flex items-center gap-2.5 cursor-pointer group" onclick="switchTab('discover')">
+        <div id="headerLogoContainer" class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-amber-100 to-rose-100 border-2 border-amber-400 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform overflow-hidden shrink-0">
+          <!-- Inline SVG recreating the attached Chibi Sardarji Groom sticker -->
+          <svg viewBox="0 0 200 215" class="w-11 h-11 sm:w-13 sm:h-13 sticker-shadow" xmlns="http://www.w3.org/2000/svg">
+            <!-- White Sticker Outline -->
+            <path d="M100 12 C62 12, 34 38, 34 74 C34 94, 43 111, 56 121 C45 130, 38 147, 36 168 C35 176, 42 181, 50 180 L58 179 L58 190 C58 199, 67 204, 78 204 L92 204 C96 204, 99 201, 100 198 C101 201, 104 204, 108 204 L122 204 C133 204, 142 199, 142 190 L142 179 L150 180 C158 181, 165 176, 164 168 C162 147, 155 130, 144 121 C157 111, 166 94, 166 74 C166 38, 138 12, 100 12 Z" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+            <!-- Kurta Body -->
+            <path d="M62 122 L138 122 L144 182 L56 182 Z" fill="#8B4A58" stroke="#3B1219" stroke-width="3.5" stroke-linejoin="round"/>
+            <!-- Paisley Pattern Accents on Kurta -->
+            <circle cx="85" cy="148" r="4" fill="none" stroke="#D8A7B1" stroke-width="1.5"/>
+            <circle cx="115" cy="155" r="4" fill="none" stroke="#D8A7B1" stroke-width="1.5"/>
+            <circle cx="95" cy="168" r="5" fill="none" stroke="#D8A7B1" stroke-width="1.5"/>
+            <!-- Left & Right Arms -->
+            <path d="M62 125 L44 164 C42 170, 52 174, 56 168 L66 146" fill="#8B4A58" stroke="#3B1219" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M138 125 L156 164 C158 170, 148 174, 144 168 L134 146" fill="#8B4A58" stroke="#3B1219" stroke-width="3.5" stroke-linecap="round"/>
+            <!-- Hands -->
+            <circle cx="49" cy="169" r="5.5" fill="#FAD2B8" stroke="#3B1219" stroke-width="3"/>
+            <circle cx="151" cy="169" r="5.5" fill="#FAD2B8" stroke="#3B1219" stroke-width="3"/>
+            <!-- Wedding Shawl (Dupatta) -->
+            <path d="M72 120 L85 120 L86 176 L69 176 Z" fill="#631D30" stroke="#3B1219" stroke-width="3"/>
+            <path d="M115 120 L128 120 L131 176 L114 176 Z" fill="#631D30" stroke="#3B1219" stroke-width="3"/>
+            <!-- Gold Shawl Stripes -->
+            <line x1="74" y1="125" x2="73" y2="172" stroke="#EAB308" stroke-width="1.5" stroke-dasharray="3 3"/>
+            <line x1="124" y1="125" x2="126" y2="172" stroke="#EAB308" stroke-width="1.5" stroke-dasharray="3 3"/>
+            <!-- Pajama & Shoes -->
+            <rect x="70" y="182" width="18" height="10" fill="#F3E8D8" stroke="#3B1219" stroke-width="3"/>
+            <rect x="112" y="182" width="18" height="10" fill="#F3E8D8" stroke="#3B1219" stroke-width="3"/>
+            <path d="M66 192 C66 189, 91 189, 91 194 C91 198, 66 198, 66 192 Z" fill="#4A1D24" stroke="#3B1219" stroke-width="3"/>
+            <path d="M109 194 C109 189, 134 189, 134 192 C134 198, 109 198, 109 194 Z" fill="#4A1D24" stroke="#3B1219" stroke-width="3"/>
+            <!-- Head / Face -->
+            <rect x="54" y="64" width="92" height="62" rx="30" fill="#FAD2B8" stroke="#3B1219" stroke-width="3.5"/>
+            <!-- Beard -->
+            <path d="M54 90 C54 116, 72 128, 100 128 C128 128, 146 116, 146 90 C142 104, 128 109, 100 109 C72 109, 58 104, 54 90 Z" fill="#4A3531" stroke="#3B1219" stroke-width="3"/>
+            <!-- Cute Rosy Cheeks -->
+            <ellipse cx="68" cy="96" rx="6" ry="3.5" fill="#F48FB1" opacity="0.7"/>
+            <ellipse cx="132" cy="96" rx="6" ry="3.5" fill="#F48FB1" opacity="0.7"/>
+            <!-- Big Cute Eyes -->
+            <circle cx="76" cy="84" r="8" fill="#2D161A"/>
+            <circle cx="73.5" cy="81.5" r="2.8" fill="#FFFFFF"/>
+            <circle cx="78.5" cy="86" r="1.3" fill="#FFFFFF"/>
+            <circle cx="124" cy="84" r="8" fill="#2D161A"/>
+            <circle cx="121.5" cy="81.5" r="2.8" fill="#FFFFFF"/>
+            <circle cx="126.5" cy="86" r="1.3" fill="#FFFFFF"/>
+            <!-- Eyebrows -->
+            <path d="M68 72 Q76 68 83 72" fill="none" stroke="#3B1219" stroke-width="3" stroke-linecap="round"/>
+            <path d="M117 72 Q124 68 132 72" fill="none" stroke="#3B1219" stroke-width="3" stroke-linecap="round"/>
+            <!-- Red Tilak -->
+            <path d="M100 59 C97 66, 97 72, 100 74 C103 72, 103 66, 100 59 Z" fill="#DC2626"/>
+            <!-- Happy Smile & Mustache -->
+            <path d="M90 105 Q100 115 110 105 Z" fill="#FFFFFF" stroke="#3B1219" stroke-width="2"/>
+            <path d="M77 103 Q89 94 100 102 Q111 94 123 103 Q113 108 100 104 Q87 108 77 103 Z" fill="#3B1A1E" stroke="#2D1115" stroke-width="2"/>
+            <!-- Turban / Pagdi (Maroon Layers) -->
+            <path d="M44 74 C40 40, 68 18, 100 18 C132 18, 160 40, 156 74 C146 60, 124 54, 100 54 C76 54, 54 60, 44 74 Z" fill="#6D2134" stroke="#3B1219" stroke-width="3.5"/>
+            <!-- Turban Folds -->
+            <path d="M52 54 Q100 22 146 46" fill="none" stroke="#3B1219" stroke-width="3"/>
+            <path d="M47 64 Q100 32 153 58" fill="none" stroke="#3B1219" stroke-width="3"/>
+            <path d="M84 20 Q108 38 118 55" fill="none" stroke="#3B1219" stroke-width="3"/>
+            <!-- Turban Shine Highlights -->
+            <ellipse cx="75" cy="34" rx="5" ry="2.5" transform="rotate(-25 75 34)" fill="#A64D64"/>
+            <circle cx="65" cy="42" r="2" fill="#A64D64"/>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-1.5">
+            <h1 class="font-display font-extrabold text-xl sm:text-2xl text-maroon-900 tracking-tight leading-none">
+              Paaji ki shaadi
+            </h1>
+            <span class="hidden sm:inline-block bg-amber-400 text-maroon-950 text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full border border-maroon-900/20 shadow-xs">
+              VIP Rishta Edition
+            </span>
+          </div>
+          <p class="text-[11px] sm:text-xs text-stone-600 font-medium mt-0.5">
+            Mission: Get <span class="font-bold text-maroon-800" id="headerGroomName">Amrik Singh</span> Married (Impossible Mode)
+          </p>
+        </div>
+      </div>
+
+      <!-- Navigation Pills -->
+      <nav class="flex items-center gap-1 sm:gap-1.5 bg-amber-100/80 p-1 rounded-2xl border border-amber-200 overflow-x-auto max-w-full">
+        <button onclick="switchTab('discover')" id="nav-discover" class="nav-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 whitespace-nowrap bg-maroon-800 text-white shadow-sm">
+          <span>💍</span> <span>Rishtas</span>
+        </button>
+        <button onclick="switchTab('preferences')" id="nav-preferences" class="nav-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 whitespace-nowrap text-stone-700 hover:bg-amber-200/60">
+          <span>🎯</span> <span class="hidden md:inline">Kaisi Bahu Chahiye</span><span class="md:hidden">Filters</span>
+        </button>
+        <button onclick="switchTab('create')" id="nav-create" class="nav-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 whitespace-nowrap text-stone-700 hover:bg-amber-200/60">
+          <span>➕</span> <span class="hidden md:inline">Naya Rishta Banao</span><span class="md:hidden">Add Girl</span>
+        </button>
+        <button onclick="switchTab('amrik')" id="nav-amrik" class="nav-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 whitespace-nowrap text-stone-700 hover:bg-amber-200/60">
+          <span>👳🏾‍♂️</span> <span class="hidden md:inline">Amrik's Profile</span><span class="md:hidden">Paaji</span>
+        </button>
+        <button onclick="switchTab('inbox')" id="nav-inbox" class="nav-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 whitespace-nowrap text-stone-700 hover:bg-amber-200/60 relative">
+          <span>💌</span> <span class="hidden sm:inline">Rishta Status</span>
+          <span id="inboxCountBadge" class="bg-rose-600 text-white text-[10px] font-extrabold px-1.5 py-0.2 rounded-full">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Live Amrik Status Ticker Bar -->
+  <div class="bg-maroon-900 text-amber-100 text-xs py-1.5 px-4 border-b border-amber-500/30">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 overflow-hidden">
+        <span class="bg-amber-400 text-maroon-950 font-extrabold px-2 py-0.5 rounded text-[10px] uppercase tracking-wider shrink-0">LIVE AUKAAT METER</span>
+        <span id="liveTickerText" class="truncate font-medium text-amber-100/95">
+          Groom: Amrik Singh (27, Indore) • Ride: Tata Altroz • Height: 5'5" • Job: Freight Broker • Warning: Flirts with every receptionist!
+        </span>
+      </div>
+      <div class="hidden sm:flex items-center gap-3 text-[11px] text-amber-300 font-semibold shrink-0">
+        <span>Total Profiles: <strong id="totalProfilesStat" class="text-white">108</strong></span>
+        <span>•</span>
+        <span>Rejections: <strong id="rejectionStat" class="text-rose-400">0</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-5">
+
+    <!-- ========================================================= -->
+    <!-- TAB 1: DISCOVER RISHTAS (SWIPE DECK + GRID BROWSER)       -->
+    <!-- ========================================================= -->
+    <section id="tab-discover" class="space-y-4">
+      <!-- Top Controls: View Mode + Archetype Filter Chips -->
+      <div class="bg-white/90 backdrop-blur border border-amber-200 rounded-3xl p-3 sm:p-4 shadow-sm space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="text-lg">🔥</span>
+            <div>
+              <h2 class="font-display font-bold text-lg sm:text-xl text-maroon-900 leading-tight">Aaj Ke Taaza Rishtas</h2>
+              <p class="text-xs text-stone-500">Swipe Right to send Rishta • Swipe Left to save Paaji's self-respect</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <!-- View Toggle -->
+            <div class="bg-stone-100 p-1 rounded-xl border border-stone-200 flex items-center text-xs font-bold">
+              <button onclick="setDiscoverMode('swipe')" id="btnModeSwipe" class="px-3 py-1.5 rounded-lg bg-maroon-800 text-white shadow-xs transition">
+                🃏 Swipe Deck
+              </button>
+              <button onclick="setDiscoverMode('grid')" id="btnModeGrid" class="px-3 py-1.5 rounded-lg text-stone-600 hover:text-stone-900 transition">
+                 grid Browse All (<span id="filteredCountLabel">108</span>)
+              </button>
+            </div>
+
+            <button onclick="shuffleDeck()" title="Shuffle Rishtas" class="p-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-maroon-900 border border-amber-300 font-bold text-xs transition">
+              🔀 Shuffle
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Chips -->
+        <div id="categoryChipsContainer" class="flex items-center gap-1.5 overflow-x-auto pb-1">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+
+      <!-- SWIPE MODE VIEW -->
+      <div id="discoverSwipeView" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Left Fun Sticker Panel (Desktop) -->
+        <div class="hidden lg:flex lg:col-span-3 flex-col gap-4">
+          <div class="bg-white border-2 border-amber-300 rounded-3xl p-4 shadow-md relative overflow-hidden">
+            <div class="absolute -right-3 -top-3 bg-rose-600 text-white text-[10px] font-extrabold px-3 py-1 rotate-12 shadow">
+              FAMILY ALERT
+            </div>
+            <h3 class="font-display font-bold text-maroon-900 text-base mb-2 flex items-center gap-1.5">
+              <span>👳🏾‍♂️</span> Groom Summary
+            </h3>
+            <div class="flex items-center gap-3 mb-3">
+              <img id="sidebarAmrikAvatar" src="" alt="Amrik Singh" class="w-14 h-14 rounded-2xl object-cover border-2 border-maroon-800 bg-amber-100" />
+              <div>
+                <p id="sidebarAmrikName" class="font-bold text-sm text-stone-900">Amrik Singh, 27</p>
+                <p id="sidebarAmrikSub" class="text-xs text-stone-500">Indore • Freight Broker</p>
+                <span class="inline-block mt-1 bg-emerald-100 text-emerald-800 text-[10px] font-bold px-2 py-0.5 rounded-full">
+                  5'5" • Tata Altroz Owner
+                </span>
+              </div>
+            </div>
+            <div class="space-y-1.5 text-xs bg-cream-100 p-3 rounded-2xl border border-amber-200/70">
+              <div class="flex justify-between"><span class="text-stone-500">Flirting Level:</span><span class="font-bold text-rose-600">Dangerously High ⚠️</span></div>
+              <div class="flex justify-between"><span class="text-stone-500">Gaming Addiction:</span><span class="font-bold text-amber-700">4 Hrs/Night 🎮</span></div>
+              <div class="flex justify-between"><span class="text-stone-500">Nature:</span><span class="font-bold text-emerald-700">Too Kind & Soft-Spoken 🥺</span></div>
+              <div class="flex justify-between"><span class="text-stone-500">Car Flex:</span><span class="font-bold text-stone-800" id="sidebarAmrikCar">Tata Altroz</span></div>
+            </div>
+            <button onclick="switchTab('amrik')" class="mt-3 w-full py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-maroon-900 font-bold text-xs border border-amber-300 transition">
+              ✏️ Edit Paaji's Details / Photo
+            </button>
+          </div>
+
+          <!-- Funny Sticker Card -->
+          <div class="bg-gradient-to-br from-maroon-900 to-maroon-800 text-cream-50 rounded-3xl p-4 shadow-lg border-2 border-amber-400/50">
+            <div class="inline-block bg-amber-400 text-maroon-950 font-extrabold text-[10px] px-2.5 py-0.5 rounded-full uppercase mb-2">
+              Indore Aunty Wisdom
+            </div>
+            <p class="font-display italic text-base leading-snug text-amber-100">
+              "Beta Amrik, ladki ko Poha-Jalebi khilane le jaoge toh woh bhi bill split karne bolegi!"
+            </p>
+            <p class="text-[11px] text-amber-300/80 mt-2">— Chachi Ji, Vijay Nagar</p>
+          </div>
+        </div>
+
+        <!-- Center Interactive Swipe Card Stack -->
+        <div class="lg:col-span-6 flex flex-col items-center">
+          <div id="cardStackContainer" class="relative w-full max-w-[430px] h-[560px] sm:h-[590px]">
+            <!-- Cards injected by JS -->
+          </div>
+
+          <!-- Action Buttons Below Card -->
+          <div class="flex items-center justify-center gap-3 sm:gap-5 mt-5 z-20">
+            <button onclick="triggerSwipe('left')" class="group flex flex-col items-center gap-1 focus:outline-none">
+              <div class="w-15 h-15 sm:w-16 sm:h-16 rounded-full bg-white border-2 border-rose-300 shadow-lg flex items-center justify-center text-2xl sm:text-3xl group-hover:scale-110 group-hover:bg-rose-50 group-active:scale-95 transition">
+                ❌
+              </div>
+              <span class="text-[11px] font-extrabold text-rose-700 bg-white/90 px-2 py-0.5 rounded-full border border-rose-200">Bhaag Paaji</span>
+            </button>
+
+            <button onclick="openCurrentProfileModal()" class="group flex flex-col items-center gap-1 focus:outline-none">
+              <div class="w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-white border-2 border-amber-300 shadow-md flex items-center justify-center text-xl group-hover:scale-110 group-hover:bg-amber-50 transition">
+                📜
+              </div>
+              <span class="text-[11px] font-bold text-stone-700 bg-white/90 px-2 py-0.5 rounded-full border border-stone-200">Full Biodata</span>
+            </button>
+
+            <button onclick="triggerSwipe('super')" class="group flex flex-col items-center gap-1 focus:outline-none">
+              <div class="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-amber-400 to-orange-500 border-2 border-white shadow-lg flex items-center justify-center text-2xl group-hover:scale-110 group-active:scale-95 transition">
+                👵
+              </div>
+              <span class="text-[11px] font-extrabold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-full border border-amber-300">Mummy Ko Bhejo</span>
+            </button>
+
+            <button onclick="triggerSwipe('right')" class="group flex flex-col items-center gap-1 focus:outline-none">
+              <div class="w-15 h-15 sm:w-16 sm:h-16 rounded-full bg-gradient-to-br from-emerald-500 to-green-600 border-2 border-white shadow-lg flex items-center justify-center text-2xl sm:text-3xl text-white group-hover:scale-110 group-active:scale-95 transition">
+                💍
+              </div>
+              <span class="text-[11px] font-extrabold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-full border border-emerald-300">Rishta Bhejo</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Roast & Compatibility Panel -->
+        <div class="lg:col-span-3 space-y-4">
+          <div id="liveRoastBox" class="bg-white border-2 border-maroon-800/20 rounded-3xl p-4 shadow-md">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-maroon-800 flex items-center gap-1">
+                <span>🔥</span> Paaji Roast Analysis
+              </span>
+              <span id="liveMatchChanceBadge" class="bg-rose-100 text-rose-700 text-xs font-extrabold px-2.5 py-0.5 rounded-full">
+                0.2% Chance
+              </span>
+            </div>
+            <p id="liveRoastCommentary" class="text-sm font-semibold text-stone-800 leading-relaxed">
+              Loading rishta intelligence...
+            </p>
+            <div class="mt-3 pt-3 border-t border-stone-100">
+              <p class="text-[11px] font-bold text-stone-500 uppercase mb-1">Friends' Verdict:</p>
+              <p id="liveFriendsVerdict" class="text-xs italic text-maroon-800 bg-amber-50 p-2.5 rounded-xl border border-amber-200">
+                "Bhai rehne de, yeh teri Altroz ki chaabi bhi rakh legi aur tujhe paidal ghar bhejegi."
+              </p>
+            </div>
+          </div>
+
+          <!-- Quick Office Share Card -->
+          <div class="bg-amber-50 border border-amber-300 rounded-3xl p-4 shadow-sm">
+            <h4 class="font-bold text-sm text-maroon-900 mb-1 flex items-center gap-1.5">
+              <span>📲</span> Roast Amrik in Office Group
+            </h4>
+            <p class="text-xs text-stone-600 mb-3">
+              Copy this girl's rishta & roast summary to paste in your office WhatsApp/Teams chat!
+            </p>
+            <button onclick="copyCurrentRoast()" class="w-full py-2.5 rounded-xl bg-maroon-800 hover:bg-maroon-900 text-white font-bold text-xs shadow transition flex items-center justify-center gap-1.5">
+              <span>📋</span> Copy Rishta Card to Roast Him
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- GRID BROWSER VIEW -->
+      <div id="discoverGridView" class="hidden space-y-4">
+        <div class="flex flex-col sm:flex-row gap-3 items-center justify-between bg-white p-3 rounded-2xl border border-amber-200">
+          <input type="text" id="gridSearchInput" oninput="renderGrid()" placeholder="Search by name, city (Indore, Delhi...), profession, or vibe..." class="w-full sm:w-96 px-4 py-2 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-maroon-700" />
+          <p class="text-xs text-stone-500 font-semibold">Click any profile card to view full Matrimony + Hinge Biodata</p>
+        </div>
+        <div id="rishtaGridContainer" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          <!-- Grid cards populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 2: AMRIK'S PREFERENCES ("KAISI BAHU CHAHIYE?")         -->
+    <!-- ========================================================= -->
+    <section id="tab-preferences" class="hidden max-w-4xl mx-auto">
+      <div class="bg-white border-2 border-amber-300 rounded-3xl p-5 sm:p-8 shadow-lg space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-amber-100 pb-4">
+          <div>
+            <span class="bg-amber-400 text-maroon-950 text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full">Paaji's Sapno Ki Rani</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-maroon-900 mt-1">Kaisi Ladki Chahiye, Amrik?</h2>
+            <p class="text-xs sm:text-sm text-stone-600">Select Amrik's dream filters. Warning: Higher expectations = brutal reality checks.</p>
+          </div>
+          <button onclick="resetPreferences()" class="px-4 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 font-bold text-xs">
+            Reset All Filters
+          </button>
+        </div>
+
+        <!-- Reality Check Banner -->
+        <div id="preferenceRoastBanner" class="bg-gradient-to-r from-maroon-900 to-maroon-800 text-white p-4 rounded-2xl border border-amber-400/50 flex items-start gap-3">
+          <span class="text-2xl">🚨</span>
+          <div>
+            <p class="text-xs uppercase font-extrabold text-amber-300 tracking-wider">Aukaat vs Expectations Meter</p>
+            <p id="preferenceRoastText" class="text-sm font-medium mt-0.5">
+              Paaji is 5'5", drives a Tata Altroz, and wants a model? Bro, even Netflix wouldn't stream this fantasy!
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Archetype Checkboxes -->
+          <div class="space-y-3">
+            <label class="block text-sm font-extrabold text-maroon-900">1. Preferred Girl Vibe / Personality</label>
+            <div id="prefCategoryCheckboxes" class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Lifestyle & Dealbreakers -->
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-extrabold text-maroon-900 mb-2">2. Minimum Dealbreakers She Must Accept</label>
+              <div class="space-y-2 text-xs font-semibold">
+                <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-cream-100 border border-amber-200 cursor-pointer">
+                  <input type="checkbox" id="prefAltroz" class="w-4 h-4 accent-maroon-800" onchange="updatePreferences()">
+                  <span>Must respect the mighty <strong>Tata Altroz</strong> (No Fortuner/G-Wagon demands)</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-cream-100 border border-amber-200 cursor-pointer">
+                  <input type="checkbox" id="prefParents" class="w-4 h-4 accent-maroon-800" onchange="updatePreferences()">
+                  <span>Happy living with <strong>Parents in Indore</strong></span>
+                </label>
+                <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-cream-100 border border-amber-200 cursor-pointer">
+                  <input type="checkbox" id="prefGaming" class="w-4 h-4 accent-maroon-800" onchange="updatePreferences()">
+                  <span>Allows late-night <strong>Gaming & Occasional Drinks</strong></span>
+                </label>
+                <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-cream-100 border border-amber-200 cursor-pointer">
+                  <input type="checkbox" id="prefFlirt" class="w-4 h-4 accent-maroon-800" onchange="updatePreferences()">
+                  <span>Won't beat him when he <strong>flirts harmlessly</strong></span>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-sm font-extrabold text-maroon-900 mb-1">
+                3. Amrik's Delusion Level: <span id="delusionLabel" class="text-rose-600">85% Delusional</span>
+              </label>
+              <input type="range" id="delusionSlider" min="10" max="100" value="85" oninput="updateDelusionMeter(this.value)" class="w-full accent-maroon-800 cursor-pointer">
+              <div class="flex justify-between text-[10px] text-stone-500 font-bold">
+                <span>Realistic (Zero Matches)</span>
+                <span>Shaadi.com Filter</span>
+                <span>Katrina Kaif Chahiye</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-4 border-t border-amber-100 flex justify-end gap-3">
+          <button onclick="applyPrefsAndGo()" class="px-6 py-3 rounded-2xl bg-maroon-800 hover:bg-maroon-900 text-white font-bold text-sm shadow-lg transition">
+            💍 Apply Filters & Show Rishtas (<span id="prefMatchingCount">108</span> Found)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 3: CREATE CUSTOM RISHTA ("NAYA RISHTA BANAO")          -->
+    <!-- ========================================================= -->
+    <section id="tab-create" class="hidden max-w-4xl mx-auto">
+      <div class="bg-white border-2 border-amber-300 rounded-3xl p-5 sm:p-8 shadow-lg space-y-6">
+        <div class="border-b border-amber-100 pb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="bg-emerald-100 text-emerald-800 text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full">Custom Profile Generator</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-maroon-900 mt-1">Naya Rishta Banao (Add Custom Girl)</h2>
+            <p class="text-xs sm:text-sm text-stone-600">Upload any funny photo, craft a custom persona & roast, and watch it appear live in Amrik's swipe deck!</p>
+          </div>
+        </div>
+
+        <form id="customRishtaForm" onsubmit="handleCreateCustomRishta(event)" class="grid grid-cols-1 md:grid-cols-12 gap-6">
+          <!-- Photo Upload Column -->
+          <div class="md:col-span-4 flex flex-col items-center space-y-3">
+            <div class="w-full aspect-[3/4] max-w-[240px] rounded-3xl border-2 border-dashed border-maroon-800/40 bg-cream-100 overflow-hidden relative flex items-center justify-center shadow-inner">
+              <img id="customPhotoPreview" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80" alt="Preview" class="w-full h-full object-cover" />
+              <span class="absolute bottom-2 left-2 right-2 bg-black/70 text-white text-[10px] text-center py-1 px-2 rounded-lg">
+                Preview Photo
+              </span>
+            </div>
+            <label class="w-full max-w-[240px] cursor-pointer py-2.5 px-4 rounded-xl bg-amber-400 hover:bg-amber-500 text-maroon-950 font-extrabold text-xs text-center shadow transition">
+              📸 Upload Photo from Device
+              <input type="file" id="customPhotoInput" accept="image/*" class="hidden" onchange="previewCustomImage(event)" />
+            </label>
+            <p class="text-[11px] text-stone-500 text-center">Or paste an image URL below if hosting online:</p>
+            <input type="url" id="customPhotoUrlInput" placeholder="https://example.com/photo.jpg" oninput="previewCustomImageUrl(this.value)" class="w-full max-w-[240px] px-3 py-1.5 rounded-xl border border-stone-300 text-xs" />
+          </div>
+
+          <!-- Details Form Column -->
+          <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Girl's Full Name *</label>
+              <input type="text" id="custName" required placeholder="e.g. Shanaya Oberoi" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm focus:border-maroon-700 focus:outline-none" />
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block text-xs font-bold text-stone-700 mb-1">Age *</label>
+                <input type="number" id="custAge" required min="20" max="45" value="25" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-stone-700 mb-1">Height *</label>
+                <input type="text" id="custHeight" required value="5'8&quot;" placeholder="5'8&quot;" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">City *</label>
+              <input type="text" id="custCity" required value="Indore (Vijay Nagar)" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Personality / Vibe Category *</label>
+              <select id="custCategory" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm bg-white">
+                <option value="Modern Baddie">Modern Baddie 💅</option>
+                <option value="Bade Baap Ki Bigdi Aulaad">Bade Baap Ki Bigdi Aulaad 💸</option>
+                <option value="High Demand Queen">High Demand Queen 👑</option>
+                <option value="Full Sanskari">Full Sanskari 🙏</option>
+                <option value="Dehaati Swag">Dehaati / Gaon Ki Chhori 🌾</option>
+                <option value="Job Karne Wali">Job Karne Wali Simple Ladki 💼</option>
+                <option value="Curvy & Glam">Curvy & Glam Bombshell 🔥</option>
+                <option value="Fitness Freak">Fitness & Gym Freak 💪</option>
+                <option value="Dominant / Controlling">Dominant & Controlling ⛓️</option>
+                <option value="Thoda Average">Thoda Average / Roast League 😂</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Profession / Role *</label>
+              <input type="text" id="custJob" required placeholder="e.g. Papa Ki Pari / HR Manager" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Match Chance with Amrik (%)</label>
+              <input type="number" id="custChance" min="0" max="100" value="0" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm" />
+            </div>
+
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold text-stone-700 mb-1">Her Bio & Demands (Matrimony + Hinge Style) *</label>
+              <textarea id="custBio" required rows="2" placeholder="e.g. Minimum 6ft height, Audi/BMW mandatory. Tata Altroz owners please swipe left." class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm"></textarea>
+            </div>
+
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold text-stone-700 mb-1">Custom Roast for Amrik (Why she will reject him) *</label>
+              <input type="text" id="custRoast" required placeholder="e.g. Bro she saw your freight broker visiting card and asked if you drive a tempo!" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm" />
+            </div>
+
+            <div class="sm:col-span-2 flex justify-end gap-3 pt-2">
+              <button type="submit" class="px-6 py-3 rounded-2xl bg-gradient-to-r from-maroon-800 to-maroon-700 hover:from-maroon-900 hover:to-maroon-800 text-white font-bold text-sm shadow-lg transition">
+                ✨ Add Rishta to Live Deck
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 4: AMRIK'S PROFILE EDITOR ("PAAJI KA BIODATA")        -->
+    <!-- ========================================================= -->
+    <section id="tab-amrik" class="hidden max-w-4xl mx-auto">
+      <div class="bg-white border-2 border-amber-300 rounded-3xl p-5 sm:p-8 shadow-lg space-y-6">
+        <div class="border-b border-amber-100 pb-4 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <span class="bg-maroon-800 text-amber-300 text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full">Groom Biodata & Photo Manager</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-maroon-900 mt-1">Amrik Singh Ka Official Biodata</h2>
+            <p class="text-xs sm:text-sm text-stone-600">Update Amrik's photos, car, height, or habits. Every girl's roast adapts to his profile!</p>
+          </div>
+          <button onclick="resetAmrikProfile()" class="px-3.5 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 font-bold text-xs">
+            Restore Default Amrik
+          </button>
+        </div>
+
+        <form onsubmit="saveAmrikProfile(event)" class="grid grid-cols-1 md:grid-cols-12 gap-6">
+          <!-- Amrik Photo Gallery Uploader -->
+          <div class="md:col-span-4 flex flex-col items-center space-y-3">
+            <div class="w-44 h-44 rounded-3xl overflow-hidden border-4 border-amber-400 shadow-lg bg-amber-100 relative">
+              <img id="amrikEditorPhoto" src="" alt="Amrik Singh" class="w-full h-full object-cover" />
+            </div>
+            <label class="w-full max-w-[220px] cursor-pointer py-2.5 px-4 rounded-xl bg-maroon-800 hover:bg-maroon-900 text-white font-bold text-xs text-center shadow transition">
+              📷 Upload Amrik's Photo
+              <input type="file" accept="image/*" class="hidden" onchange="handleAmrikPhotoUpload(event)" />
+            </label>
+            <p class="text-[11px] text-stone-500 text-center">Saved automatically in browser storage so you can show him anytime!</p>
+          </div>
+
+          <!-- Amrik Stats Form -->
+          <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Full Name</label>
+              <input type="text" id="amrikNameInput" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm font-semibold" />
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block text-xs font-bold text-stone-700 mb-1">Age</label>
+                <input type="number" id="amrikAgeInput" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm font-semibold" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-stone-700 mb-1">Height</label>
+                <input type="text" id="amrikHeightInput" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm font-semibold" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">City & Living Setup</label>
+              <input type="text" id="amrikCityInput" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Profession</label>
+              <input type="text" id="amrikJobInput" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Vehicle / Flex</label>
+              <input type="text" id="amrikCarInput" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-stone-700 mb-1">Languages Spoken</label>
+              <input type="text" id="amrikLangInput" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold text-stone-700 mb-1">Habits & Personality</label>
+              <input type="text" id="amrikTraitsInput" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold text-stone-700 mb-1">Amrik's Pickup Line / Bio</label>
+              <textarea id="amrikBioInput" rows="2" class="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm"></textarea>
+            </div>
+            <div class="sm:col-span-2 flex justify-end">
+              <button type="submit" class="px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-lg transition">
+                💾 Save Paaji's Profile
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 5: RISHTA STATUS & REJECTION HISTORY                  -->
+    <!-- ========================================================= -->
+    <section id="tab-inbox" class="hidden max-w-4xl mx-auto space-y-4">
+      <div class="bg-white border-2 border-amber-300 rounded-3xl p-5 sm:p-6 shadow-md flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="font-display font-bold text-2xl text-maroon-900">Sent Rishtas & Beizzati Log</h2>
+          <p class="text-xs text-stone-600">Live updates from girls' families after seeing Amrik's Biodata & Tata Altroz.</p>
+        </div>
+        <button onclick="clearInboxHistory()" class="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 font-bold text-xs">
+          Clear History
+        </button>
+      </div>
+
+      <div id="inboxListContainer" class="space-y-3">
+        <!-- Populated via JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 1: FULL MATRIMONY + HINGE BIODATA VIEWER            -->
+  <!-- ========================================================= -->
+  <div id="biodataModal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="bg-cream-50 border-2 border-amber-400 rounded-3xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl relative">
+      <button onclick="closeBiodataModal()" class="sticky top-3 float-right mr-3 z-20 w-9 h-9 rounded-full bg-black/70 text-white font-bold flex items-center justify-center hover:bg-black">
+        ✕
+      </button>
+      <div id="biodataModalContent">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 2: DRAMATIC RISHTA OUTCOME POPUP (MATCH / ROAST)    -->
+  <!-- ========================================================= -->
+  <div id="outcomeModal" class="fixed inset-0 z-50 hidden bg-maroon-950/85 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-cream-50 border-4 border-amber-400 rounded-3xl max-w-md w-full p-6 text-center shadow-2xl relative overflow-hidden">
+      <div id="outcomeBadge" class="inline-block px-4 py-1 rounded-full text-xs font-extrabold uppercase tracking-widest mb-3">
+        RISHTA UPDATE
+      </div>
+
+      <div class="flex items-center justify-center gap-3 my-3">
+        <img id="outcomeAmrikImg" src="" class="w-20 h-20 rounded-full object-cover border-4 border-maroon-800 shadow-md" />
+        <span id="outcomeEmoji" class="text-4xl animate-bounce">💔</span>
+        <img id="outcomeGirlImg" src="" class="w-20 h-20 rounded-full object-cover border-4 border-amber-500 shadow-md" />
+      </div>
+
+      <h3 id="outcomeTitle" class="font-display font-extrabold text-2xl text-maroon-900 mt-2">
+        Rishta Rejected!
+      </h3>
+      <p id="outcomeMessage" class="text-sm text-stone-700 font-medium mt-2 leading-relaxed bg-white p-3.5 rounded-2xl border border-amber-200">
+        She saw your height (5'5") and asked if you're looking for a wife or a babysitter.
+      </p>
+
+      <div class="mt-5 flex flex-col sm:flex-row gap-2.5">
+        <button onclick="copyOutcomeRoast()" class="flex-1 py-2.5 px-4 rounded-xl bg-amber-400 hover:bg-amber-500 text-maroon-950 font-extrabold text-xs shadow">
+          📋 Copy Roast for Group Chat
+        </button>
+        <button onclick="closeOutcomeModal()" class="flex-1 py-2.5 px-4 rounded-xl bg-maroon-800 hover:bg-maroon-900 text-white font-bold text-xs shadow">
+          Next Rishta ➡️
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBox" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-maroon-950 text-amber-200 border border-amber-400 px-5 py-2.5 rounded-full text-xs font-bold shadow-2xl">
+    Copied to clipboard!
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-maroon-950 text-amber-200/80 text-center py-4 px-4 text-xs border-t border-amber-500/30 mt-10">
+    <p class="font-semibold">
+      Made with ❤️ & Zero Hope for <span class="text-amber-400 font-bold">Amrik Singh</span> • Paaji ki shaadi™ (100% Parody & Office Entertainment)
+    </p>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- JAVASCRIPT APPLICATION LOGIC & 108 PROFILES GENERATOR     -->
+  <!-- ========================================================= -->
+  <script>
+    // ---------------------------------------------------------
+    // 1. DEFAULT AMRIK SINGH PROFILE & SVG AVATAR GENERATOR
+    // ---------------------------------------------------------
+    function createChibiSvgDataUri() {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+        <rect width="200" height="200" fill="#FDE68A"/>
+        <circle cx="100" cy="105" r="55" fill="#FAD2B8" stroke="#3B1219" stroke-width="4"/>
+        <path d="M45 92 C42 48, 72 24, 100 24 C128 24, 158 48, 155 92 C142 74, 122 68, 100 68 C78 68, 58 74, 45 92 Z" fill="#6D2134" stroke="#3B1219" stroke-width="4"/>
+        <path d="M45 108 C45 142, 68 160, 100 160 C132 160, 155 142, 155 108 C148 124, 130 132, 100 132 C70 132, 52 124, 45 108 Z" fill="#4A3531" stroke="#3B1219" stroke-width="4"/>
+        <circle cx="76" cy="100" r="8" fill="#2D161A"/>
+        <circle cx="73" cy="97" r="3" fill="#FFF"/>
+        <circle cx="124" cy="100" r="8" fill="#2D161A"/>
+        <circle cx="121" cy="97" r="3" fill="#FFF"/>
+        <path d="M100 72 C97 80, 97 86, 100 88 C103 86, 103 80, 100 72 Z" fill="#DC2626"/>
+        <path d="M74 122 Q88 112 100 121 Q112 112 126 122 Q114 128 100 123 Q86 128 74 122 Z" fill="#3B1A1E"/>
+        <path d="M88 126 Q100 138 112 126 Z" fill="#FFF"/>
+      </svg>`;
+      return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
+    }
+
+    const DEFAULT_AMRIK = {
+      name: "Amrik Singh",
+      age: 27,
+      religion: "Sikh",
+      height: "5'5\"",
+      city: "Indore (Living with Parents)",
+      job: "Freight Broker",
+      car: "Tata Altroz",
+      languages: "Hindi, English, Punjabi",
+      traits: "Flirts a lot, Gamer, Occasional Drinker, Non-Smoker, Funny, Hardworking, Way Too Kind & Soft-Spoken",
+      bio: "Soft-spoken Sardarji from Indore. Can book a 20-ton truck in 5 minutes, lose a PUBG match in 2, and compliment your outfit before you say Hello.",
+      photo: createChibiSvgDataUri()
+    };
+
+    let amrikProfile = JSON.parse(localStorage.getItem('paaji_amrik_profile')) || { ...DEFAULT_AMRIK };
+
+    // ---------------------------------------------------------
+    // 2. CURATED RELIABLE PORTRAIT PHOTOS (UNSPLASH)
+    // ---------------------------------------------------------
+    const PORTRAIT_POOL = [
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1524638431109-93d95c968f03?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1513956589380-bad6acb9b9d4?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1521146764736-56c929d59c83?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80",
+      "https://images.unsplash.com/photo-1520813792240-56fc4a3765a7?auto=format&fit=crop&w=700&q=80"
+    ];
+
+    function getFallbackPortrait(name, bgHex = "7D1B35") {
+      const initials = name.split(" ").map(n => n[0]).join("").slice(0, 2).toUpperCase();
+      return `https://placehold.co/600x800/${bgHex}/FFFDF9?text=${encodeURIComponent(initials + " • Rishta")}`;
+    }
+
+    // ---------------------------------------------------------
+    // 3. ARCHETYPES & 108 PROCEDURAL + HANDCRAFTED PROFILES
+    // ---------------------------------------------------------
+    const CATEGORIES = [
+      "All",
+      "Modern Baddie",
+      "Bade Baap Ki Bigdi Aulaad",
+      "High Demand Queen",
+      "Full Sanskari",
+      "Dehaati Swag",
+      "Job Karne Wali",
+      "Curvy & Glam",
+      "Fitness Freak",
+      "Dominant / Controlling",
+      "Thoda Average"
+    ];
+
+    const HANDCRAFTED_PROFILES = [
+      {
+        id: 1,
+        name: "Shanaya Singhania",
+        age: 25,
+        height: "5'9\"",
+        city: "South Delhi / Indore",
+        category: "Bade Baap Ki Bigdi Aulaad",
+        job: "Full-Time Zara Shopper & Papa's CEO",
+        income: "₹0 (Papa gives ₹3L/month pocket money)",
+        gotra: "Kashyap • Non-Manglik",
+        family: "Nuclear • 4 Bungalows",
+        matchChance: 0,
+        sticker: "AUKAAT CHECK 💸",
+        photo: PORTRAIT_POOL[0],
+        bio: "If your car doesn't have a sunroof AND a Mercedes logo, don't even breathe near my profile. Looking for a 6'2\" guy who owns a private jet.",
+        prompts: [
+          { q: "My biggest ick is...", a: "Guys who drive hatchbacks like Tata Altroz and call it 'sporty'." },
+          { q: "Green flag I look for...", a: "Black Amex card and zero parents living with us." }
+        ],
+        roast: "Bro she googled 'Tata Altroz price' and asked if it comes free with a Happy Meal.",
+        verdict: "Bhai tu iski ek Starbucks coffee ka bill bhi freight brokerage se nahi bhar payega!"
+      },
+      {
+        id: 2,
+        name: "Simranpreet Kaur Gill",
+        age: 26,
+        height: "5'8\"",
+        city: "Chandigarh",
+        category: "High Demand Queen",
+        job: "Luxury Wedding Planner",
+        income: "₹28 LPA",
+        gotra: "Gill • Sikh",
+        family: "Upper Class Jatt Family",
+        matchChance: 1,
+        sticker: "6FT MINIMUM 📏",
+        photo: PORTRAIT_POOL[1],
+        bio: "Sikhni with standards higher than Burj Khalifa. Minimum height 6'1\" so I can wear 5-inch heels. Must own 50 acres of land in Punjab or a penthouse in Dubai.",
+        prompts: [
+          { q: "Instant rejection if...", a: "You are 5'5\" and try to compensate by flirting with me." },
+          { q: "My dream honeymoon...", a: "Amalfi Coast, not Pachmarhi in an Altroz." }
+        ],
+        roast: "Height Filter Alert! Amrik needs a 7-inch wooden stool just to make eye contact with her.",
+        verdict: "Paaji, yeh tujhe apne chhote bhai ka school bag pakadne ke liye bhi nahi rakhegi!"
+      },
+      {
+        id: 3,
+        name: "Babita Devi Yadav",
+        age: 27,
+        height: "5'4\"",
+        city: "Ujjain Outskirts",
+        category: "Dehaati Swag",
+        job: "Sarpanch Ji Ki Beti & Buffalo Dairy Owner",
+        income: "15 Litre Doodh Daily",
+        gotra: "Yadav • Pure Desi",
+        family: "Joint Family (28 Members)",
+        matchChance: 12,
+        sticker: "BELAN READY 🏏",
+        photo: PORTRAIT_POOL[5],
+        bio: "Gaon ki sherni hoon. Subah 4 baje uth ke gobar-paani aur khet sambhalti hoon. Agar kisi aur ladki ko aankh utha ke dekha toh wahi patak ke dho dungi!",
+        prompts: [
+          { q: "My love language...", a: "Desi ghee ke laddoo aur khuli dhamki." },
+          { q: "Warning for husband...", a: "Daaru piya ya game khela toh teri Altroz ke tyre puncture kar dungi." }
+        ],
+        roast: "Amrik's soft-spoken flirting will last 3 seconds before Babita pulls out a 4-foot lathi.",
+        verdict: "Bhai yeh teri saari flirting ek hi din mein theek kar degi! Bhaag ja!"
+      },
+      {
+        id: 4,
+        name: "Riya Malhotra",
+        age: 26,
+        height: "5'6\"",
+        city: "Indore (Vijay Nagar)",
+        category: "Modern Baddie",
+        job: "Influencer & Café Reviewer",
+        income: "₹18 LPA + Free Sushi",
+        gotra: "Malhotra • Punjabi",
+        family: "Modern Liberal",
+        matchChance: 3,
+        sticker: "RED FLAG MAGNET 💅",
+        photo: PORTRAIT_POOL[2],
+        bio: "Aesthetic queen ✨ Need a personal photographer boyfriend who knows my good angles. If you live with your parents, how will we host midnight techno afterparties?",
+        prompts: [
+          { q: "Swipe left if...", a: "You say 'Mummy se pooch ke bataunga' before going to Goa." },
+          { q: "My ideal Sunday...", a: "Brunch at 56 Dukan, not listening to freight truck rates." }
+        ],
+        roast: "She thinks 'Freight Broker' means someone who sells second-hand cardboard boxes.",
+        verdict: "Bro she is way out of your league, she'll turn you into her unpaid ring-light stand!"
+      },
+      {
+        id: 5,
+        name: "Kavita Sharma",
+        age: 28,
+        height: "5'3\"",
+        city: "Bhopal",
+        category: "Full Sanskari",
+        job: "Sanskrit Teacher & Bhajan Singer",
+        income: "₹6 LPA",
+        gotra: "Bhardwaj • Manglik",
+        family: "Traditional Joint",
+        matchChance: 18,
+        sticker: "100% SANSKARI 🙏",
+        photo: PORTRAIT_POOL[7],
+        bio: "Subah 4:30 baje Surya Namaskar, shaam ko Tulsi pooja. Pati dev ke charan dabana mera dharm hai. No onion, no garlic, no alcohol, no video games!",
+        prompts: [
+          { q: "Dealbreaker...", a: "Boys who drink occasionally or play violent video games." },
+          { q: "After marriage...", a: "We will delete Instagram and listen to satsang together." }
+        ],
+        roast: "She will uninstall PUBG/BGMI on wedding night and replace Amrik's occasional peg with karela juice.",
+        verdict: "Bhai sanskari hai par teri gaming aur Friday night drink dono khatam ho jayenge!"
+      },
+      {
+        id: 6,
+        name: "Natasha Verma",
+        age: 27,
+        height: "5'7\"",
+        city: "Mumbai / Indore",
+        category: "Curvy & Glam",
+        job: "Fashion Stylist & Zumba Coach",
+        income: "₹22 LPA",
+        gotra: "Verma • Modern",
+        family: "Chill Family",
+        matchChance: 4,
+        sticker: "CURVY BOMBSHELL 🔥",
+        photo: PORTRAIT_POOL[4],
+        bio: "Confident, curvy, and unapologetically bold 💃 I turn heads wherever I walk. Looking for a man who can handle a queen without getting insecure when guys stare.",
+        prompts: [
+          { q: "Can you handle me?", a: "Only if you don't act like a shy, soft-spoken puppy." },
+          { q: "My vibe...", a: "Heavy curves, heavier attitude, zero tolerance for cheapness." }
+        ],
+        roast: "Amrik is way too polite and soft-spoken—she'll eat him alive in the first 10 minutes of the date.",
+        verdict: "Paaji, tu sharma ke hi behosh ho jayega iske saamne!"
+      },
+      {
+        id: 7,
+        name: "Major Gauri Rathore",
+        age: 29,
+        height: "5'8\"",
+        city: "Indore (Mhow)",
+        category: "Dominant / Controlling",
+        job: "Strict HR Director & Martial Arts Black Belt",
+        income: "₹32 LPA",
+        gotra: "Rathore • Rajput",
+        family: "Disciplined",
+        matchChance: 2,
+        sticker: "LIFE = HELL ⛓️",
+        photo: PORTRAIT_POOL[6],
+        bio: "I run my house like a military camp. Live location sharing 24/7, phone password mandatory, pocket money ₹500/week. If you flirt with any girl, sleep on the balcony.",
+        prompts: [
+          { q: "Who wears the pants?", a: "I wear the pants, the belt, and hold your Tata Altroz keys." },
+          { q: "Gaming policy...", a: "Zero screen time after 9 PM. Lights out!" }
+        ],
+        roast: "She already drafted a 42-page marriage contract banning Amrik from smiling at female coworkers.",
+        verdict: "Bro she is way too controlling for you! Yeh teri zindagi nark bana degi!"
+      },
+      {
+        id: 8,
+        name: "Coach Meera Nair",
+        age: 26,
+        height: "5'7\"",
+        city: "Pune / Indore",
+        category: "Fitness Freak",
+        job: "CrossFit Athlete & Whey Protein Evangelist",
+        income: "₹16 LPA",
+        gotra: "Nair • Fit",
+        family: "Health Obsessed",
+        matchChance: 5,
+        sticker: "NO POHA JALEBI 💪",
+        photo: PORTRAIT_POOL[8],
+        bio: "I deadlift 110kg for warm-up. No sugar, no oil, no Poha-Jalebi, no alcohol! If you can't do 50 pushups right now, swipe left immediately.",
+        prompts: [
+          { q: "First date idea...", a: "10km morning sprint followed by boiled broccoli." },
+          { q: "Red flag...", a: "Sitting on a chair all day brokering trucks and gaming." }
+        ],
+        roast: "She can bench-press Amrik (5'5\") with one hand while drinking a protein shake.",
+        verdict: "Bhai yeh tujhe subah 5 baje utha ke Indori Poha chhudwa degi!"
+      },
+      {
+        id: 9,
+        name: "Pooja Tiwari",
+        age: 27,
+        height: "5'4\"",
+        city: "Indore (Palasia)",
+        category: "Job Karne Wali",
+        job: "Senior Tax Auditor (CA)",
+        income: "₹14 LPA",
+        gotra: "Tiwari • Brahmin",
+        family: "Middle Class Educated",
+        matchChance: 28,
+        sticker: "EXCEL SHEET WIFE 💼",
+        photo: PORTRAIT_POOL[9],
+        bio: "Simple working girl who loves peace, chai, and spreadsheets. Looking for a loyal, non-flirty husband who comes straight home from office.",
+        prompts: [
+          { q: "My biggest fear...", a: "A husband who flirts with every girl he meets." },
+          { q: "Financial rule...", a: "Every rupee of freight commission must be logged in Excel." }
+        ],
+        roast: "Actually a decent match, EXCEPT she will audit Amrik's DMs every Sunday morning!",
+        verdict: "Yeh wali acchi hai bhai, bas apna flirting band karna padega!"
+      },
+      {
+        id: 10,
+        name: "Chanchal Chaturvedi",
+        age: 29,
+        height: "5'1\"",
+        city: "Ratlam",
+        category: "Thoda Average",
+        job: "Panchayat Clerk & TikTok Poet",
+        income: "₹4.5 LPA",
+        gotra: "Chaturvedi",
+        family: "Simple",
+        matchChance: 35,
+        sticker: "EVEN SHE SAID NO 😂",
+        photo: PORTRAIT_POOL[12],
+        bio: "Shayari likhti hoon aur Ratlami sev khati hoon. Mujhe bhi Hrithik Roshan jaisa lamba ladka chahiye, kam se kam 6 feet ka!",
+        prompts: [
+          { q: "Why I'm picky...", a: "5'5\" ladke mere saamne chhote lagte hain." },
+          { q: "Car preference...", a: "Altroz nahi, kam se kam Scorpio chahiye." }
+        ],
+        roast: "Ultimate Beizzati: Even she rejected Amrik saying 'Sorry, you're not Hrithik Roshan!'",
+        verdict: "Bhai isne bhi teri Altroz aur height ko reject kar diya, ab toh chullu bhar paani mein doob ja!"
+      }
+    ];
+
+    // Generate 98 more rich, hilarious profiles to make 108 total ("108 Shubh Rishtas"!)
+    const FIRST_NAMES = [
+      "Aarohi", "Ananya", "Kritika", "Sneha", "Nandini", "Tanya", "Mitali", "Harleen", "Jasleen", "Navneet",
+      "Divya", "Shruti", "Pallavi", "Komal", "Payal", "Roshni", "Sonal", "Priyanka", "Megha", "Neha",
+      "Ishita", "Vanya", "Kiara", "Tara", "Avni", "Zoya", "Alisha", "Mehak", "Gurbani", "Manpreet",
+      "Sukhmani", "Ravneet", "Chahat", "Bhumika", "Diksha", "Sakshi", "Anjali", "Monika", "Geetanjali", "Kajal",
+      "Rupali", "Swati", "Preeti", "Juhi", "Nisha", "Aishwarya", "Lavanya", "Trisha", "Shreya", "Radhika"
+    ];
+    const LAST_NAMES = [
+      "Sharma", "Verma", "Kaur", "Gill", "Sandhu", "Bajwa", "Kapoor", "Malhotra", "Khanna", "Chopra",
+      "Agrawal", "Jain", "Patel", "Rathore", "Chauhan", "Joshi", "Dubey", "Mishra", "Pandey", "Gupta",
+      "Bansal", "Mittal", "Soni", "Tiwari", "Trivedi", "Kulkarni", "Deshmukh", "Oberoi", "Sethi", "Ahluwalia"
+    ];
+    const CITIES = [
+      "Indore (Vijay Nagar)", "Indore (AB Road)", "Indore (Palasia)", "Bhopal", "Chandigarh",
+      "Ludhiana", "Jalandhar", "South Delhi", "Gurugram", "Mumbai", "Pune", "Jaipur", "Ujjain", "Jabalpur"
+    ];
+
+    const ARCHETYPE_TEMPLATES = {
+      "Modern Baddie": {
+        heights: ["5'7\"", "5'8\"", "5'9\""],
+        jobs: ["PR Executive", "Fashion Blogger", "UI/UX Designer", "Event Curator", "Makeup Artist"],
+        sticker: "BADDIE ALERT 💅",
+        chanceRange: [1, 5],
+        bios: [
+          "Living on iced matcha and good vibes. Don't text me 'kya kar rahi ho' unless you're booking a Maldives trip.",
+          "Indore's hottest baddie. Looking for a guy with aesthetic sense—not someone wearing neon sports shoes with kurta.",
+          "If your idea of romance is a long drive in a Tata Altroz on Ring Road, please stay home."
+        ],
+        roasts: [
+          "She saw Amrik's gaming headset photo and blocked him across 4 social media platforms.",
+          "She thinks freight brokering means working at a courier shop in Rajwada.",
+          "Amrik tried to flirt with 'Kya aap Google ho?' and she replied 'No, I'm out of your league.'"
+        ],
+        verdicts: [
+          "Bhai yeh tujhe friendzone bhi nahi karegi, seedha 'Bhaiya' bolegi!",
+          "Teri soft-spoken baatein iske attitude ke aage mute ho jayengi!"
+        ]
+      },
+      "Bade Baap Ki Bigdi Aulaad": {
+        heights: ["5'8\"", "5'9\"", "5'10\""],
+        jobs: ["Papa Ki Pari", "Boutique Owner (Loss Making)", "Trust Fund Kid", "Interior Stylist"],
+        sticker: "DADDY'S PRINCESS 💸",
+        chanceRange: [0, 2],
+        bios: [
+          "My dog eats imported salmon worth more than your monthly EMI. Need a boy whose family owns at least 3 factories.",
+          "Never travelled in anything smaller than a Fortuner. What even is a Tata Altroz? Sounds like a cough syrup.",
+          "Zero cooking skills, 100% shopping skills. Need a husband who agrees with everything I say."
+        ],
+        roasts: [
+          "Her monthly salon bill is equal to Amrik's 6 months of truck brokerage.",
+          "She asked if 'living with parents' means living in a 10-acre farmhouse.",
+          "Instant rejection: She only dates guys whose height starts with 6."
+        ],
+        verdicts: [
+          "Bhai iske kharche uthane ke liye tujhe 500 truck roz book karne padenge!",
+          "Yeh teri Altroz ko apni scooty ke peeche baandh ke le jayegi!"
+        ]
+      },
+      "High Demand Queen": {
+        heights: ["5'8\"", "5'9\"", "5'10\""],
+        jobs: ["Corporate Lawyer", "Investment Banker", "Airline Pilot", "Architect"],
+        sticker: "IMPOSSIBLE STANDARDS 👑",
+        chanceRange: [0, 3],
+        bios: [
+          "Checklist: 6'1\"+, IIT/IIM grad, ₹60 LPA+, owns independent villa, zero bad habits, fluent in French.",
+          "I didn't study 18 hours a day to settle for a guy who plays video games till 2 AM.",
+          "Looking for an alpha billionaire. Soft-spoken guys need not apply."
+        ],
+        roasts: [
+          "Amrik failed 9 out of 10 criteria on her checklist—and the 10th was 'Must be breathing'.",
+          "She rejected him solely on the 5'5\" height filter before reading his name.",
+          "She said: 'Sweet guy, would make a great brother for my younger cousin.'"
+        ],
+        verdicts: [
+          "No chance Paaji! Yeh interview ke pehle round mein hi tujhe disqualify kar degi!",
+          "Bhai iske demands padh ke toh HR bhi resign kar de!"
+        ]
+      },
+      "Full Sanskari": {
+        heights: ["5'2\"", "5'3\"", "5'4\""],
+        jobs: ["School Teacher", "Home Maker", "Classical Dancer", "Ayurveda Practitioner"],
+        sticker: "SANSKARI BAHU 🙏",
+        chanceRange: [15, 30],
+        bios: [
+          "Bado ka aadar aur chhoto se pyaar. Subah 5 baje aarti karti hoon. Pati dev ke liye roz 56 bhog banaungi.",
+          "Seeking a pure vegetarian, teetotaler, non-gaming sanskari boy who respects elders.",
+          "Flirting is a sin before marriage. Let's talk only when both mothers are on speakerphone."
+        ],
+        roasts: [
+          "She fainted when she heard Amrik drinks occasionally and flirts with coworkers.",
+          "She will replace his weekend party with 3-hour Ramayan path.",
+          "Compatible with his parents, completely incompatible with Amrik's flirting!"
+        ],
+        verdicts: [
+          "Mummy khush ho jayengi bhai, par teri saari masti khatam!",
+          "Agar tu isse flirty joke maarega toh yeh seedha tere papa ko complain karegi!"
+        ]
+      },
+      "Dehaati Swag": {
+        heights: ["5'4\"", "5'5\"", "5'6\""],
+        jobs: ["Kheti-Baadi Queen", "Gaon Ki Mukhiya Beti", "Tractor Driver & Farmer"],
+        sticker: "DESI SHERNI 🌾",
+        chanceRange: [8, 20],
+        bios: [
+          "Seedhi baat no bakwas! Shaadi ke baad khet mein haath batana padega. Shehar ke nakhre nahi chalenge.",
+          "Mujhe angrezi nahi aati par belan bilkul nishane pe lagta hai. Kisi aur ladki ko dekha toh khair nahi!",
+          "Altroz bech ke Mahindra Tractor lena padega, tabhi rishta pakka samjho."
+        ],
+        roasts: [
+          "She challenged Amrik to an arm-wrestling match and broke his wrist in 2 seconds.",
+          "She doesn't care about his English, she wants to know how many buffaloes he owns.",
+          "Amrik's soft voice won't even be audible over her tractor engine."
+        ],
+        verdicts: [
+          "Bhai yeh tujhe utha ke patak degi agar tune galti se bhi kisi aur ko 'Hi' bola!",
+          "Full comedy ho jayegi ghar mein, par tu zinda bachega ya nahi pata nahi!"
+        ]
+      },
+      "Job Karne Wali": {
+        heights: ["5'4\"", "5'5\"", "5'6\""],
+        jobs: ["TCS Systems Engineer", "Bank PO", "HR Executive", "Content Writer", "Accounts Manager"],
+        sticker: "SIMPLE & WORKING 💼",
+        chanceRange: [22, 42],
+        bios: [
+          "9-to-6 corporate slave looking for a simple, kind, hardworking partner who splits household chores.",
+          "No drama, no show-off. Happy with Tata Altroz as long as you're loyal and don't flirt around!",
+          "Love weekend movies, street food, and peaceful family life in Indore."
+        ],
+        roasts: [
+          "She actually likes Amrik's kindness—until she finds out he flirts with every girl in his office!",
+          "She wants a 50-50 partner, meaning Amrik has to wash dishes after gaming.",
+          "Almost a match, but her mom thinks 'Freight Broker' is too risky compared to a government job."
+        ],
+        verdicts: [
+          "Bro yeh teri league mein hai! Bas apni flirting ki aadat chhod de toh baat ban sakti hai!",
+          "Acchi ladki hai bhai, par iske office ke 4 ladke already line mein hain!"
+        ]
+      },
+      "Curvy & Glam": {
+        heights: ["5'5\"", "5'6\"", "5'7\""],
+        jobs: ["Plus-Size Model", "Boutique Founder", "Choreographer", "Salon Owner"],
+        sticker: "GLAM & CURVY 🔥",
+        chanceRange: [3, 10],
+        bios: [
+          "Thick thighs, heavy curves, and zero patience for boring guys. Need someone bold who can match my energy!",
+          "I dress to kill every single day. If you get jealous easily, swipe left right now.",
+          "Looking for a dashing Sardarji—at least 5'11\" with broad shoulders."
+        ],
+        roasts: [
+          "Amrik is way too polite and shy—he'll blush like a tomato just saying hello to her.",
+          "She said: 'Cute height bro, do you come in Large size?'",
+          "She needs a bodybuilder, not a freight broker who games till 3 AM."
+        ],
+        verdicts: [
+          "Paaji aapki aankhein phati ki phati reh jayengi, par yeh haan nahi bolegi!",
+          "Bhai tu bohot shareef hai iske saamne, yeh tujhe khaa jayegi!"
+        ]
+      },
+      "Fitness Freak": {
+        heights: ["5'6\"", "5'7\"", "5'8\""],
+        jobs: ["Certified Gym Trainer", "Zumba & Yoga Instructor", "Nutritionist", "Marathon Runner"],
+        sticker: "GYM BEAST 💪",
+        chanceRange: [4, 12],
+        bios: [
+          "Abs are made in the kitchen, not at Chappan Dukan! Looking for a gym partner for life.",
+          "6 pack abs mandatory. No alcohol, no late-night gaming, strict 8 hours sleep.",
+          "I can do 25 pull-ups. How many can you do, Amrik?"
+        ],
+        roasts: [
+          "She looked at Amrik's lifestyle and prescribed 6 months of boiled chicken and 5 AM running.",
+          "She banned Poha-Jalebi on the very first chat message.",
+          "She lifts heavier weights than the cargo Amrik brokers."
+        ],
+        verdicts: [
+          "Bhai yeh teri saari Friday night drinks aur Poha party band karwa degi!",
+          "Iske saath shaadi matlab roz subah 5 baje marathon!"
+        ]
+      },
+      "Dominant / Controlling": {
+        heights: ["5'6\"", "5'7\"", "5'8\""],
+        jobs: ["Operations Head", "School Principal", "Legal Advisor", "Strict Boss Lady"],
+        sticker: "BOSS LADY ⛓️",
+        chanceRange: [2, 8],
+        bios: [
+          "My way or the highway. Salary credited to my account, pocket money on Sundays based on good behavior.",
+          "I check call logs, WhatsApp chats, and Google Maps timeline every night at 10 PM.",
+          "Looking for a soft-spoken, obedient husband who never argues."
+        ],
+        roasts: [
+          "Because Amrik is way too kind and soft-spoken, she will turn him into a full-time house butler!",
+          "She already picked out his clothes for the next 10 years.",
+          "Zero flirting allowed—even looking at a female billboard is banned."
+        ],
+        verdicts: [
+          "BHAAG PAAJI BHAAG! Yeh teri zindagi jhand kar degi!",
+          "Tu itna shareef hai ki yeh tujhse roz pocha lagwayegi!"
+        ]
+      },
+      "Thoda Average": {
+        heights: ["5'0\"", "5'1\"", "5'2\""],
+        jobs: ["Data Entry Operator", "Tuition Teacher", "Receptionist", "Shop Assistant"],
+        sticker: "ROAST SPECIAL 😂",
+        chanceRange: [25, 45],
+        bios: [
+          "Mummy bolti hai main lakhon mein ek hoon. Mujhe bhi Salman Khan jaisa handsome aur 6ft lamba ladka chahiye.",
+          "Ghar ke kaam nahi aate par reels bohot acchi banati hoon. Car mein kam se kam Creta honi chahiye.",
+          "Simple girl with high dreams. Short guys please excuse."
+        ],
+        roasts: [
+          "Maximum Embarrassment: Even she rejected Amrik saying 'Tata Altroz mein meri saheliyan hasengi!'",
+          "She asked for a 6-foot hunk despite being 5'0\" herself!",
+          "Friends' favorite profile to tease Amrik: 'Bro even she swiped left on you!'"
+        ],
+        verdicts: [
+          "Bhai isne bhi reject kar diya toh ab Himalaya hi ek option bacha hai!",
+          "Dekh le bhai, iske bhi nakhre teri Altroz se bade hain!"
+        ]
+      }
+    };
+
+    function generateAllProfiles() {
+      const savedCustom = JSON.parse(localStorage.getItem('paaji_custom_profiles')) || [];
+      const generated = [...savedCustom, ...HANDCRAFTED_PROFILES];
+      const catKeys = Object.keys(ARCHETYPE_TEMPLATES);
+
+      let idCounter = 11;
+      for (let i = 0; i < 98; i++) {
+        const cat = catKeys[i % catKeys.length];
+        const tpl = ARCHETYPE_TEMPLATES[cat];
+        const fName = FIRST_NAMES[i % FIRST_NAMES.length];
+        const lName = LAST_NAMES[(i * 3 + 7) % LAST_NAMES.length];
+        const fullName = `${fName} ${lName}`;
+        const age = 23 + (i % 7);
+        const height = tpl.heights[i % tpl.heights.length];
+        const city = CITIES[(i * 5) % CITIES.length];
+        const job = tpl.jobs[i % tpl.jobs.length];
+        const photo = PORTRAIT_POOL[(i * 7 + 3) % PORTRAIT_POOL.length];
+        const chance = tpl.chanceRange[0] + (i % (tpl.chanceRange[1] - tpl.chanceRange[0] + 1));
+
+        generated.push({
+          id: idCounter++,
+          name: fullName,
+          age,
+          height,
+          city,
+          category: cat,
+          job,
+          income: cat === "Bade Baap Ki Bigdi Aulaad" ? "Papa's Black Card" : `₹${5 + (i % 25)} LPA`,
+          gotra: `${lName} • ${i % 3 === 0 ? "Manglik" : "Non-Manglik"}`,
+          family: i % 2 === 0 ? "Joint Family" : "Nuclear Modern",
+          matchChance: chance,
+          sticker: tpl.sticker,
+          photo,
+          bio: tpl.bios[i % tpl.bios.length],
+          prompts: [
+            { q: "Why I might reject Amrik...", a: tpl.roasts[i % tpl.roasts.length] },
+            { q: "My non-negotiable...", a: tpl.verdicts[i % tpl.verdicts.length] }
+          ],
+          roast: tpl.roasts[i % tpl.roasts.length],
+          verdict: tpl.verdicts[i % tpl.verdicts.length]
+        });
+      }
+      return generated;
+    }
+
+    // ---------------------------------------------------------
+    // 4. APPLICATION STATE
+    // ---------------------------------------------------------
+    let allProfiles = generateAllProfiles();
+    let activeCategory = "All";
+    let discoverMode = "swipe"; // 'swipe' | 'grid'
+    let deckProfiles = [...allProfiles];
+    let currentIndex = 0;
+    let inboxHistory = JSON.parse(localStorage.getItem('paaji_inbox_history')) || [];
+    let rejectionCount = parseInt(localStorage.getItem('paaji_rejection_count') || '0', 10);
+
+    let preferences = {
+      categories: [],
+      altroz: false,
+      parents: false,
+      gaming: false,
+      flirt: false,
+      delusion: 85
+    };
+
+    // ---------------------------------------------------------
+    // 5. INITIALIZATION & NAVIGATION
+    // ---------------------------------------------------------
+    window.addEventListener('DOMContentLoaded', () => {
+      syncAmrikUI();
+      renderCategoryChips();
+      renderPreferenceCheckboxes();
+      applyFilters();
+      renderInbox();
+      updateStatsBar();
+    });
+
+    function switchTab(tabName) {
+      const tabs = ['discover', 'preferences', 'create', 'amrik', 'inbox'];
+      tabs.forEach(t => {
+        document.getElementById(`tab-${t}`).classList.add('hidden');
+        const btn = document.getElementById(`nav-${t}`);
+        btn.classList.remove('bg-maroon-800', 'text-white', 'shadow-sm');
+        btn.classList.add('text-stone-700');
+      });
+
+      document.getElementById(`tab-${tabName}`).classList.remove('hidden');
+      const activeBtn = document.getElementById(`nav-${tabName}`);
+      activeBtn.classList.add('bg-maroon-800', 'text-white', 'shadow-sm');
+      activeBtn.classList.remove('text-stone-700');
+
+      if (tabName === 'inbox') renderInbox();
+      if (tabName === 'preferences') updatePreferences();
+    }
+
+    function setDiscoverMode(mode) {
+      discoverMode = mode;
+      const swipeView = document.getElementById('discoverSwipeView');
+      const gridView = document.getElementById('discoverGridView');
+      const btnSwipe = document.getElementById('btnModeSwipe');
+      const btnGrid = document.getElementById('btnModeGrid');
+
+      if (mode === 'swipe') {
+        swipeView.classList.remove('hidden');
+        gridView.classList.add('hidden');
+        btnSwipe.classList.add('bg-maroon-800', 'text-white');
+        btnSwipe.classList.remove('text-stone-600');
+        btnGrid.classList.remove('bg-maroon-800', 'text-white');
+        btnGrid.classList.add('text-stone-600');
+        renderSwipeDeck();
+      } else {
+        swipeView.classList.add('hidden');
+        gridView.classList.remove('hidden');
+        btnGrid.classList.add('bg-maroon-800', 'text-white');
+        btnGrid.classList.remove('text-stone-600');
+        btnSwipe.classList.remove('bg-maroon-800', 'text-white');
+        btnSwipe.classList.add('text-stone-600');
+        renderGrid();
+      }
+    }
+
+    // ---------------------------------------------------------
+    // 6. CATEGORY CHIPS & FILTERING
+    // ---------------------------------------------------------
+    function renderCategoryChips() {
+      const container = document.getElementById('categoryChipsContainer');
+      container.innerHTML = CATEGORIES.map(cat => {
+        const isActive = activeCategory === cat;
+        return `
+          <button onclick="selectCategory('${cat}')"
+            class="px-3 py-1.5 rounded-full text-xs font-bold whitespace-nowrap border transition ${
+              isActive
+                ? 'bg-maroon-800 text-amber-200 border-maroon-900 shadow-xs'
+                : 'bg-cream-100 text-stone-700 border-amber-200 hover:bg-amber-100'
+            }">
+            ${cat}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      renderCategoryChips();
+      applyFilters();
+    }
+
+    function applyFilters() {
+      deckProfiles = allProfiles.filter(p => {
+        if (activeCategory !== "All" && p.category !== activeCategory) return false;
+        if (preferences.categories.length > 0 && !preferences.categories.includes(p.category)) return false;
+        return true;
+      });
+      currentIndex = 0;
+      document.getElementById('filteredCountLabel').textContent = deckProfiles.length;
+      renderSwipeDeck();
+      if (discoverMode === 'grid') renderGrid();
+    }
+
+    function shuffleDeck() {
+      for (let i = deckProfiles.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [deckProfiles[i], deckProfiles[j]] = [deckProfiles[j], deckProfiles[i]];
+      }
+      currentIndex = 0;
+      renderSwipeDeck();
+      if (discoverMode === 'grid') renderGrid();
+      showToast("🔀 Rishtas shuffled! Fresh beizzati loaded.");
+    }
+
+    // ---------------------------------------------------------
+    // 7. SWIPE DECK RENDERING & DRAG PHYSICS
+    // ---------------------------------------------------------
+    function renderSwipeDeck() {
+      const container = document.getElementById('cardStackContainer');
+      if (deckProfiles.length === 0) {
+        container.innerHTML = `
+          <div class="w-full h-full bg-white rounded-3xl border-2 border-amber-300 flex flex-col items-center justify-center p-6 text-center shadow-lg">
+            <span class="text-5xl mb-3">🤷🏾‍♂️</span>
+            <h3 class="font-display font-bold text-xl text-maroon-900">Koi Rishta Nahi Mila!</h3>
+            <p class="text-xs text-stone-600 mt-1">Even fake girls ran away from these filters. Reset filters to see more rishtas!</p>
+            <button onclick="selectCategory('All')" class="mt-4 px-5 py-2.5 rounded-xl bg-maroon-800 text-white font-bold text-xs">Show All 108 Rishtas</button>
+          </div>
+        `;
+        return;
+      }
+
+      if (currentIndex >= deckProfiles.length) {
+        currentIndex = 0;
+      }
+
+      // Render top 2 cards for stack depth
+      const visibleCards = [];
+      for (let offset = 1; offset >= 0; offset--) {
+        const idx = (currentIndex + offset) % deckProfiles.length;
+        visibleCards.push({ profile: deckProfiles[idx], isTop: offset === 0 });
+      }
+
+      container.innerHTML = visibleCards.map(({ profile, isTop }) => {
+        const dynamicRoast = personalizeRoast(profile);
+        return `
+          <div id="${isTop ? 'activeSwipeCard' : 'nextSwipeCard'}"
+            class="swipe-card absolute inset-0 rounded-3xl overflow-hidden bg-stone-900 border-4 ${isTop ? 'border-amber-400 shadow-2xl z-10 cursor-grab' : 'border-amber-200/60 scale-95 opacity-80 z-0'}">
+            
+            <!-- Portrait Photo with Guaranteed Fallback -->
+            <img src="${profile.photo}"
+              onerror="this.onerror=null;this.src='${getFallbackPortrait(profile.name)}';"
+              alt="${profile.name}"
+              class="w-full h-full object-cover pointer-events-none" />
+
+            <!-- Top Gradient & Stickers -->
+            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-black/75 via-black/30 to-transparent p-4 flex items-start justify-between pointer-events-none">
+              <span class="bg-amber-400 text-maroon-950 text-[11px] font-extrabold uppercase px-3 py-1 rounded-full shadow-md border border-white/60">
+                ${profile.category}
+              </span>
+              <span class="bg-rose-600 text-white text-[11px] font-extrabold uppercase px-3 py-1 rounded-full shadow-md rotate-3 border border-white/40">
+                ${profile.sticker}
+              </span>
+            </div>
+
+            <!-- Swipe Stamp Overlays (Hidden until dragged) -->
+            <div id="${isTop ? 'stampLike' : ''}" class="hidden absolute top-16 left-6 border-4 border-emerald-400 bg-emerald-950/80 text-emerald-300 font-extrabold text-2xl px-4 py-1.5 rounded-xl -rotate-12 pointer-events-none">
+              RISHTA BHEJO 💍
+            </div>
+            <div id="${isTop ? 'stampNope' : ''}" class="hidden absolute top-16 right-6 border-4 border-rose-500 bg-rose-950/80 text-rose-300 font-extrabold text-2xl px-4 py-1.5 rounded-xl rotate-12 pointer-events-none">
+              BHAAG PAAJI ❌
+            </div>
+
+            <!-- Bottom Info Overlay -->
+            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black via-black/90 to-transparent pt-20 pb-5 px-5 text-white">
+              <div class="flex items-end justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <h3 class="font-display font-extrabold text-2xl sm:text-3xl leading-none">
+                      ${profile.name}, <span class="font-sans font-bold text-xl text-amber-300">${profile.age}</span>
+                    </h3>
+                  </div>
+                  <p class="text-xs sm:text-sm text-amber-100/90 font-medium mt-1">
+                    💼 ${profile.job} • 📏 ${profile.height}
+                  </p>
+                  <p class="text-xs text-stone-300 mt-0.5">
+                    📍 ${profile.city} • ${profile.gotra}
+                  </p>
+                </div>
+                <button onclick="openBiodataModal(${profile.id})" class="shrink-0 bg-white/20 hover:bg-white/30 backdrop-blur-md text-white text-xs font-bold px-3 py-2 rounded-xl border border-white/30 transition pointer-events-auto">
+                  Biodata ↗
+                </button>
+              </div>
+
+              <!-- Bio Snippet -->
+              <p class="text-xs sm:text-sm text-stone-100 mt-3 line-clamp-2 leading-relaxed">
+                "${profile.bio}"
+              </p>
+
+              <!-- Mini Roast Strip -->
+              <div class="mt-3 bg-maroon-950/90 border border-amber-400/50 rounded-2xl p-2.5 flex items-center gap-2">
+                <span class="text-base shrink-0">🔥</span>
+                <p class="text-[11px] text-amber-200 font-semibold line-clamp-2">
+                  ${dynamicRoast}
+                </p>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      updateSideRoastPanel(deckProfiles[currentIndex]);
+      attachDragListeners();
+    }
+
+    function personalizeRoast(profile) {
+      return profile.roast
+        .replace(/Tata Altroz/gi, amrikProfile.car)
+        .replace(/5'5"/g, amrikProfile.height)
+        .replace(/Amrik/g, amrikProfile.name.split(' ')[0]);
+    }
+
+    function updateSideRoastPanel(profile) {
+      if (!profile) return;
+      document.getElementById('liveMatchChanceBadge').textContent = `${profile.matchChance}% Match Chance`;
+      document.getElementById('liveRoastCommentary').textContent = personalizeRoast(profile);
+      document.getElementById('liveFriendsVerdict').textContent = `"${profile.verdict}"`;
+    }
+
+    // Touch & Mouse Drag Physics for Top Card
+    function attachDragListeners() {
+      const card = document.getElementById('activeSwipeCard');
+      if (!card) return;
+
+      let startX = 0;
+      let currentX = 0;
+      let isDragging = false;
+
+      const stampLike = document.getElementById('stampLike');
+      const stampNope = document.getElementById('stampNope');
+
+      const onStart = (clientX) => {
+        isDragging = true;
+        startX = clientX;
+        card.classList.add('dragging');
+      };
+
+      const onMove = (clientX) => {
+        if (!isDragging) return;
+        currentX = clientX - startX;
+        const rotate = currentX * 0.06;
+        card.style.transform = `translateX(${currentX}px) rotate(${rotate}deg)`;
+
+        if (currentX > 45) {
+          stampLike.classList.remove('hidden');
+          stampNope.classList.add('hidden');
+        } else if (currentX < -45) {
+          stampNope.classList.remove('hidden');
+          stampLike.classList.add('hidden');
+        } else {
+          stampLike.classList.add('hidden');
+          stampNope.classList.add('hidden');
+        }
+      };
+
+      const onEnd = () => {
+        if (!isDragging) return;
+        isDragging = false;
+        card.classList.remove('dragging');
+
+        if (currentX > 110) {
+          triggerSwipe('right');
+        } else if (currentX < -110) {
+          triggerSwipe('left');
+        } else {
+          card.style.transform = '';
+          stampLike.classList.add('hidden');
+          stampNope.classList.add('hidden');
+        }
+        currentX = 0;
+      };
+
+      card.addEventListener('mousedown', (e) => {
+        if (e.target.tagName === 'BUTTON') return;
+        onStart(e.clientX);
+      });
+      window.addEventListener('mousemove', (e) => onMove(e.clientX));
+      window.addEventListener('mouseup', onEnd);
+
+      card.addEventListener('touchstart', (e) => {
+        if (e.target.tagName === 'BUTTON') return;
+        onStart(e.touches[0].clientX);
+      }, { passive: true });
+      card.addEventListener('touchmove', (e) => {
+        if (isDragging) onMove(e.touches[0].clientX);
+      }, { passive: true });
+      card.addEventListener('touchend', onEnd);
+    }
+
+    // ---------------------------------------------------------
+    // 8. SWIPE ACTIONS & DRAMATIC ROAST OUTCOMES
+    // ---------------------------------------------------------
+    const REJECTION_EXCUSES = [
+      (p) => `Instant Block! ${p.name} googled "${amrikProfile.car} ground clearance" and laughed for 14 minutes.`,
+      (p) => `Height Filter Failed! ${p.name} (${p.height}) asked if ${amrikProfile.name} (${amrikProfile.height}) is applying as her ring-bearer.`,
+      (p) => `Aunty Alert! ${p.name}'s mother asked if "Freight Broker" means Amrik lifts cardboard boxes at Transport Nagar.`,
+      (p) => `She replied: "Aww you're so soft-spoken and sweet! Can I tie Rakhi to you this Raksha Bandhan?"`,
+      (p) => `Caught Red-Handed! ${p.name} saw Amrik flirting with the receptionist in the background of his selfie.`,
+      (p) => `Gaming Dealbreaker! ${p.name} said she wants a husband, not a 27-year-old yelling "Cover me, revive do!" at 2 AM.`,
+      (p) => `Living with Parents Issue: ${p.name} asked if she has to ask permission from Amrik's Mummy before ordering Swiggy.`
+    ];
+
+    let lastOutcomeCopyText = "";
+
+    function triggerSwipe(direction) {
+      if (deckProfiles.length === 0) return;
+      const profile = deckProfiles[currentIndex];
+      const card = document.getElementById('activeSwipeCard');
+
+      if (card) {
+        if (direction === 'left') {
+          card.style.transform = 'translateX(-140%) rotate(-22deg)';
+          card.style.opacity = '0';
+        } else {
+          card.style.transform = 'translateX(140%) rotate(22deg)';
+          card.style.opacity = '0';
+        }
+      }
+
+      setTimeout(() => {
+        if (direction === 'right' || direction === 'super') {
+          handleRishtaSent(profile, direction === 'super');
+        } else {
+          showToast(`❌ Saved Paaji from ${profile.name}!`);
+        }
+        currentIndex = (currentIndex + 1) % deckProfiles.length;
+        renderSwipeDeck();
+      }, 220);
+    }
+
+    function handleRishtaSent(profile, isSuperMummy) {
+      // 85% chance of hilarious rejection/roast, 15% chance of funny conditional match
+      const roll = Math.random() * 100;
+      const isMiracleMatch = roll < Math.max(8, profile.matchChance * 0.4);
+
+      let statusTitle = "";
+      let statusMsg = "";
+      let badgeText = "";
+      let emoji = "";
+      let statusTag = "";
+
+      if (isMiracleMatch) {
+        badgeText = "MIRACLE RISHTA ACCEPTED! 🎉";
+        emoji = "🥳";
+        statusTitle = `${profile.name} Said "Dekhte Hain"!`;
+        statusMsg = isSuperMummy
+          ? `Her Mummy liked Amrik's soft-spoken nature! Condition: Amrik must sell his gaming PC and upgrade from ${amrikProfile.car} to a Fortuner before Engagement.`
+          : `Shocking! ${profile.name} found Amrik funny & kind. Warning: ${profile.verdict}`;
+        statusTag = "Conditional Haan (Bring Fortuner) 🟡";
+      } else {
+        rejectionCount++;
+        localStorage.setItem('paaji_rejection_count', rejectionCount.toString());
+        updateStatsBar();
+
+        const excuseFn = REJECTION_EXCUSES[Math.floor(Math.random() * REJECTION_EXCUSES.length)];
+        badgeText = isSuperMummy ? "MUMMY NE BHI REJECT KAR DIYA 👵❌" : "RISHTA REJECTED & ROASTED ❌";
+        emoji = "💀";
+        statusTitle = `${profile.name} Rejected Paaji!`;
+        statusMsg = `${excuseFn(profile)} (${personalizeRoast(profile)})`;
+        statusTag = "Blocked & Roasted ❌";
+      }
+
+      // Log into Rishta Status Inbox
+      inboxHistory.unshift({
+        id: Date.now(),
+        girlName: profile.name,
+        girlPhoto: profile.photo,
+        category: profile.category,
+        type: isSuperMummy ? "Mummy Ko Bheja 👵" : "Rishta Sent 💍",
+        statusTag,
+        message: statusMsg,
+        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+      });
+      localStorage.setItem('paaji_inbox_history', JSON.stringify(inboxHistory));
+      renderInbox();
+
+      // Show Dramatic Outcome Modal
+      const badgeEl = document.getElementById('outcomeBadge');
+      badgeEl.textContent = badgeText;
+      badgeEl.className = `inline-block px-4 py-1 rounded-full text-xs font-extrabold uppercase tracking-widest mb-3 ${
+        isMiracleMatch ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'
+      }`;
+
+      document.getElementById('outcomeAmrikImg').src = amrikProfile.photo;
+      document.getElementById('outcomeGirlImg').src = profile.photo;
+      document.getElementById('outcomeEmoji').textContent = emoji;
+      document.getElementById('outcomeTitle').textContent = statusTitle;
+      document.getElementById('outcomeMessage').textContent = statusMsg;
+
+      lastOutcomeCopyText = `💍 *Paaji ki shaadi Update!* 👳🏾‍♂️\nAmrik sent a rishta to *${profile.name}* (${profile.category}, ${profile.city}).\nResult: *${statusTitle}*\nReason: ${statusMsg}`;
+
+      document.getElementById('outcomeModal').classList.remove('hidden');
+    }
+
+    function closeOutcomeModal() {
+      document.getElementById('outcomeModal').classList.add('hidden');
+    }
+
+    function copyOutcomeRoast() {
+      copyTextToClipboard(lastOutcomeCopyText);
+    }
+
+    // ---------------------------------------------------------
+    // 9. GRID BROWSER & FULL MATRIMONY/HINGE BIODATA MODAL
+    // ---------------------------------------------------------
+    function renderGrid() {
+      const container = document.getElementById('rishtaGridContainer');
+      const query = (document.getElementById('gridSearchInput')?.value || "").toLowerCase();
+
+      const filtered = deckProfiles.filter(p =>
+        p.name.toLowerCase().includes(query) ||
+        p.city.toLowerCase().includes(query) ||
+        p.job.toLowerCase().includes(query) ||
+        p.category.toLowerCase().includes(query)
+      );
+
+      container.innerHTML = filtered.map(p => `
+        <div onclick="openBiodataModal(${p.id})" class="bg-white rounded-3xl overflow-hidden border border-amber-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition cursor-pointer flex flex-col">
+          <div class="relative h-64 bg-stone-200">
+            <img src="${p.photo}" onerror="this.onerror=null;this.src='${getFallbackPortrait(p.name)}';" alt="${p.name}" class="w-full h-full object-cover" />
+            <span class="absolute top-2.5 left-2.5 bg-maroon-900/90 text-amber-200 text-[10px] font-bold px-2.5 py-1 rounded-full">
+              ${p.category}
+            </span>
+            <span class="absolute bottom-2.5 right-2.5 bg-rose-600 text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full">
+              ${p.matchChance}% Match
+            </span>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <h4 class="font-display font-bold text-lg text-maroon-900">${p.name}, ${p.age}</h4>
+              <p class="text-xs text-stone-500 font-medium">${p.job} • ${p.height}</p>
+              <p class="text-xs text-stone-400 mt-0.5">📍 ${p.city}</p>
+              <p class="text-xs text-stone-700 mt-2 line-clamp-2 italic">"${p.bio}"</p>
+            </div>
+            <div class="mt-3 pt-2.5 border-t border-amber-100 flex items-center justify-between text-[11px] font-bold text-maroon-800">
+              <span>View Full Biodata</span>
+              <span>💍 →</span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openCurrentProfileModal() {
+      if (deckProfiles[currentIndex]) {
+        openBiodataModal(deckProfiles[currentIndex].id);
+      }
+    }
+
+    function openBiodataModal(id) {
+      const p = allProfiles.find(item => item.id === id);
+      if (!p) return;
+
+      const content = document.getElementById('biodataModalContent');
+      content.innerHTML = `
+        <div class="relative h-72 sm:h-80 bg-stone-900">
+          <img src="${p.photo}" onerror="this.onerror=null;this.src='${getFallbackPortrait(p.name)}';" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent flex flex-col justify-end p-6 text-white">
+            <div class="flex flex-wrap gap-2 mb-2">
+              <span class="bg-amber-400 text-maroon-950 text-xs font-extrabold px-3 py-0.5 rounded-full">${p.category}</span>
+              <span class="bg-rose-600 text-white text-xs font-extrabold px-3 py-0.5 rounded-full">${p.sticker}</span>
+            </div>
+            <h2 class="font-display font-extrabold text-3xl">${p.name}, ${p.age}</h2>
+            <p class="text-sm text-amber-200 font-medium">${p.job} • ${p.city}</p>
+          </div>
+        </div>
+
+        <div class="p-6 space-y-5">
+          <!-- Matrimony Biodata Grid -->
+          <div>
+            <h4 class="text-xs font-extrabold uppercase tracking-wider text-maroon-800 mb-2">📜 Official Matrimony Biodata</h4>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs">
+              <div class="bg-white p-3 rounded-2xl border border-amber-200">
+                <span class="text-stone-400 block">Height</span>
+                <strong class="text-stone-900">${p.height} (Amrik: ${amrikProfile.height})</strong>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border border-amber-200">
+                <span class="text-stone-400 block">Package / Lifestyle</span>
+                <strong class="text-stone-900">${p.income}</strong>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border border-amber-200">
+                <span class="text-stone-400 block">Gotra & Kundli</span>
+                <strong class="text-stone-900">${p.gotra}</strong>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border border-amber-200">
+                <span class="text-stone-400 block">Family Type</span>
+                <strong class="text-stone-900">${p.family}</strong>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border border-amber-200">
+                <span class="text-stone-400 block">Paaji Match %</span>
+                <strong class="text-rose-600">${p.matchChance}% Chance</strong>
+              </div>
+              <div class="bg-white p-3 rounded-2xl border border-amber-200">
+                <span class="text-stone-400 block">Altroz Acceptance</span>
+                <strong class="text-rose-700">${p.matchChance > 20 ? 'Maybe 🤔' : 'Zero ❌'}</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hinge Prompts -->
+          <div class="space-y-2.5">
+            <h4 class="text-xs font-extrabold uppercase tracking-wider text-maroon-800">💬 Hinge-Style Prompts</h4>
+            ${p.prompts.map(pr => `
+              <div class="bg-white p-4 rounded-2xl border border-amber-200 shadow-2xs">
+                <p class="text-xs font-bold text-stone-500">${pr.q}</p>
+                <p class="font-display font-bold text-base text-maroon-900 mt-1">"${pr.a}"</p>
+              </div>
+            `).join('')}
+          </div>
+
+          <!-- Roast Box -->
+          <div class="bg-maroon-900 text-amber-100 p-4 rounded-2xl border border-amber-400">
+            <p class="text-xs font-extrabold uppercase text-amber-400">🔥 Why Amrik Has No Chance:</p>
+            <p class="text-sm font-medium mt-1">${personalizeRoast(p)}</p>
+            <p class="text-xs italic text-amber-200/80 mt-2">Coworkers' Note: "${p.verdict}"</p>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <button onclick="copyProfileRoastById(${p.id})" class="flex-1 py-3 px-4 rounded-2xl bg-amber-400 hover:bg-amber-500 text-maroon-950 font-extrabold text-xs shadow">
+              📋 Copy Biodata to Roast Amrik
+            </button>
+            <button onclick="closeBiodataModal(); handleRishtaSent(allProfiles.find(x=>x.id===${p.id}), false);" class="flex-1 py-3 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow">
+              💍 Send Amrik's Rishta Anyway
+            </button>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('biodataModal').classList.remove('hidden');
+    }
+
+    function closeBiodataModal() {
+      document.getElementById('biodataModal').classList.add('hidden');
+    }
+
+    function copyCurrentRoast() {
+      const p = deckProfiles[currentIndex];
+      if (p) copyProfileRoastById(p.id);
+    }
+
+    function copyProfileRoastById(id) {
+      const p = allProfiles.find(item => item.id === id);
+      if (!p) return;
+      const text = `👳🏾‍♂️ *Paaji ki shaadi — New Rishta for ${amrikProfile.name}!*\n👩 *Name:* ${p.name} (${p.age}, ${p.height})\n📍 *City:* ${p.city} | 💼 ${p.job}\n🏷️ *Vibe:* ${p.category}\n💬 *Her Bio:* "${p.bio}"\n🔥 *Roast:* ${personalizeRoast(p)}\n😂 *Verdict:* ${p.verdict}`;
+      copyTextToClipboard(text);
+    }
+
+    // ---------------------------------------------------------
+    // 10. PREFERENCES TAB LOGIC
+    // ---------------------------------------------------------
+    function renderPreferenceCheckboxes() {
+      const container = document.getElementById('prefCategoryCheckboxes');
+      const cats = CATEGORIES.filter(c => c !== "All");
+      container.innerHTML = cats.map(cat => `
+        <label class="flex items-center gap-2 p-2.5 rounded-xl bg-cream-100 border border-amber-200 cursor-pointer text-xs font-semibold hover:bg-amber-100/70">
+          <input type="checkbox" value="${cat}" class="pref-cat-cb w-4 h-4 accent-maroon-800" onchange="updatePreferences()">
+          <span>${cat}</span>
+        </label>
+      `).join('');
+    }
+
+    function updatePreferences() {
+      const checkedCats = Array.from(document.querySelectorAll('.pref-cat-cb:checked')).map(cb => cb.value);
+      preferences.categories = checkedCats;
+      preferences.altroz = document.getElementById('prefAltroz').checked;
+      preferences.parents = document.getElementById('prefParents').checked;
+      preferences.gaming = document.getElementById('prefGaming').checked;
+      preferences.flirt = document.getElementById('prefFlirt').checked;
+
+      const count = allProfiles.filter(p => checkedCats.length === 0 || checkedCats.includes(p.category)).length;
+      document.getElementById('prefMatchingCount').textContent = count;
+
+      const roastEl = document.getElementById('preferenceRoastText');
+      if (checkedCats.includes("Bade Baap Ki Bigdi Aulaad") || checkedCats.includes("Modern Baddie")) {
+        roastEl.textContent = `Amrik (${amrikProfile.height}, ${amrikProfile.car}) wants a South Delhi Baddie? Bro, even Google Maps can't find a route to this match!`;
+      } else if (preferences.flirt && preferences.gaming) {
+        roastEl.textContent = "Wants a girl who allows late-night gaming, occasional drinking, AND flirting with receptionists? AI is still inventing this girl!";
+      } else {
+        roastEl.textContent = `${count} profiles match these filters, and approximately 99.4% of them will still reject Amrik's ${amrikProfile.car}!`;
+      }
+    }
+
+    function updateDelusionMeter(val) {
+      preferences.delusion = val;
+      const label = document.getElementById('delusionLabel');
+      if (val < 35) label.textContent = `${val}% Realistic (Still Zero Matches)`;
+      else if (val < 75) label.textContent = `${val}% Shaadi.com Optimist`;
+      else label.textContent = `${val}% Peak Delusion (Katrina Chahiye)`;
+    }
+
+    function resetPreferences() {
+      document.querySelectorAll('.pref-cat-cb').forEach(cb => cb.checked = false);
+      ['prefAltroz', 'prefParents', 'prefGaming', 'prefFlirt'].forEach(id => document.getElementById(id).checked = false);
+      document.getElementById('delusionSlider').value = 85;
+      updateDelusionMeter(85);
+      updatePreferences();
+    }
+
+    function applyPrefsAndGo() {
+      activeCategory = "All";
+      renderCategoryChips();
+      applyFilters();
+      switchTab('discover');
+      showToast("🎯 Filters applied! Good luck Paaji!");
+    }
+
+    // ---------------------------------------------------------
+    // 11. CREATE CUSTOM RISHTA PROFILE
+    // ---------------------------------------------------------
+    let uploadedCustomPhotoDataUrl = "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80";
+
+    function previewCustomImage(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        uploadedCustomPhotoDataUrl = e.target.result;
+        document.getElementById('customPhotoPreview').src = uploadedCustomPhotoDataUrl;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function previewCustomImageUrl(url) {
+      if (url && url.startsWith('http')) {
+        uploadedCustomPhotoDataUrl = url;
+        document.getElementById('customPhotoPreview').src = url;
+      }
+    }
+
+    function handleCreateCustomRishta(e) {
+      e.preventDefault();
+      const newProfile = {
+        id: Date.now(),
+        name: document.getElementById('custName').value.trim(),
+        age: parseInt(document.getElementById('custAge').value, 10) || 25,
+        height: document.getElementById('custHeight').value.trim() || "5'7\"",
+        city: document.getElementById('custCity').value.trim(),
+        category: document.getElementById('custCategory').value,
+        job: document.getElementById('custJob').value.trim(),
+        income: "VIP Custom Rishta",
+        gotra: "Special Office Entry",
+        family: "Exclusive",
+        matchChance: parseInt(document.getElementById('custChance').value, 10) || 0,
+        sticker: "NEW RISHTA ✨",
+        photo: uploadedCustomPhotoDataUrl,
+        bio: document.getElementById('custBio').value.trim(),
+        prompts: [
+          { q: "Why I might reject Amrik...", a: document.getElementById('custRoast').value.trim() },
+          { q: "Office Friends' Verdict...", a: "Bro she is way out of your league!" }
+        ],
+        roast: document.getElementById('custRoast').value.trim(),
+        verdict: "Custom rishta specially crafted by your coworkers to roast you!"
+      };
+
+      const savedCustom = JSON.parse(localStorage.getItem('paaji_custom_profiles')) || [];
+      savedCustom.unshift(newProfile);
+      try {
+        localStorage.setItem('paaji_custom_profiles', JSON.stringify(savedCustom));
+      } catch (err) {
+        showToast("⚠️ Photo too large for localStorage, added for current session!");
+      }
+
+      allProfiles.unshift(newProfile);
+      activeCategory = "All";
+      renderCategoryChips();
+      applyFilters();
+      updateStatsBar();
+
+      e.target.reset();
+      switchTab('discover');
+      setDiscoverMode('swipe');
+      showToast(`✨ ${newProfile.name} added right to the top of Amrik's deck!`);
+    }
+
+    // ---------------------------------------------------------
+    // 12. AMRIK'S PROFILE EDITOR & PERSISTENCE
+    // ---------------------------------------------------------
+    function syncAmrikUI() {
+      document.getElementById('headerGroomName').textContent = amrikProfile.name;
+      document.getElementById('sidebarAmrikAvatar').src = amrikProfile.photo;
+      document.getElementById('sidebarAmrikName').textContent = `${amrikProfile.name}, ${amrikProfile.age}`;
+      document.getElementById('sidebarAmrikSub').textContent = `${amrikProfile.city.split('(')[0].trim()} • ${amrikProfile.job}`;
+      document.getElementById('sidebarAmrikCar').textContent = amrikProfile.car;
+
+      document.getElementById('liveTickerText').textContent =
+        `Groom: ${amrikProfile.name} (${amrikProfile.age}, ${amrikProfile.city}) • Ride: ${amrikProfile.car} • Height: ${amrikProfile.height} • Job: ${amrikProfile.job} • Warning: Flirts a lot!`;
+
+      // Populate editor inputs
+      document.getElementById('amrikEditorPhoto').src = amrikProfile.photo;
+      document.getElementById('amrikNameInput').value = amrikProfile.name;
+      document.getElementById('amrikAgeInput').value = amrikProfile.age;
+      document.getElementById('amrikHeightInput').value = amrikProfile.height;
+      document.getElementById('amrikCityInput').value = amrikProfile.city;
+      document.getElementById('amrikJobInput').value = amrikProfile.job;
+      document.getElementById('amrikCarInput').value = amrikProfile.car;
+      document.getElementById('amrikLangInput').value = amrikProfile.languages;
+      document.getElementById('amrikTraitsInput').value = amrikProfile.traits;
+      document.getElementById('amrikBioInput').value = amrikProfile.bio;
+    }
+
+    function handleAmrikPhotoUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        amrikProfile.photo = e.target.result;
+        document.getElementById('amrikEditorPhoto').src = amrikProfile.photo;
+        localStorage.setItem('paaji_amrik_profile', JSON.stringify(amrikProfile));
+        syncAmrikUI();
+        showToast("📸 Paaji's new photo updated!");
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function saveAmrikProfile(e) {
+      e.preventDefault();
+      amrikProfile.name = document.getElementById('amrikNameInput').value.trim() || "Amrik Singh";
+      amrikProfile.age = parseInt(document.getElementById('amrikAgeInput').value, 10) || 27;
+      amrikProfile.height = document.getElementById('amrikHeightInput').value.trim() || "5'5\"";
+      amrikProfile.city = document.getElementById('amrikCityInput').value.trim();
+      amrikProfile.job = document.getElementById('amrikJobInput').value.trim();
+      amrikProfile.car = document.getElementById('amrikCarInput').value.trim();
+      amrikProfile.languages = document.getElementById('amrikLangInput').value.trim();
+      amrikProfile.traits = document.getElementById('amrikTraitsInput').value.trim();
+      amrikProfile.bio = document.getElementById('amrikBioInput').value.trim();
+
+      localStorage.setItem('paaji_amrik_profile', JSON.stringify(amrikProfile));
+      syncAmrikUI();
+      renderSwipeDeck();
+      showToast("💾 Paaji's biodata saved! All girls' roasts updated.");
+    }
+
+    function resetAmrikProfile() {
+      amrikProfile = { ...DEFAULT_AMRIK };
+      localStorage.setItem('paaji_amrik_profile', JSON.stringify(amrikProfile));
+      syncAmrikUI();
+      renderSwipeDeck();
+      showToast("🔄 Restored original Amrik Singh biodata!");
+    }
+
+    // ---------------------------------------------------------
+    // 13. INBOX HISTORY & UTILITIES
+    // ---------------------------------------------------------
+    function renderInbox() {
+      document.getElementById('inboxCountBadge').textContent = inboxHistory.length;
+      const container = document.getElementById('inboxListContainer');
+
+      if (inboxHistory.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white rounded-3xl p-8 text-center border border-amber-200">
+            <span class="text-4xl">📭</span>
+            <p class="font-bold text-stone-700 mt-2">Abhi tak ek bhi rishta nahi bheja!</p>
+            <p class="text-xs text-stone-500 mt-1">Swipe right on any girl in the Rishtas tab to see her family's hilarious reaction.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = inboxHistory.map(item => `
+        <div class="bg-white rounded-2xl p-4 border border-amber-200 shadow-xs flex items-start gap-3.5">
+          <img src="${item.girlPhoto}" onerror="this.onerror=null;this.src='${getFallbackPortrait(item.girlName)}';" class="w-14 h-14 rounded-2xl object-cover border border-amber-300 shrink-0" />
+          <div class="flex-1 min-w-0">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h4 class="font-bold text-sm text-maroon-900">${item.girlName} <span class="text-xs font-normal text-stone-500">(${item.category})</span></h4>
+              <span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full ${
+                item.statusTag.includes('Haan') ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'
+              }">
+                ${item.statusTag}
+              </span>
+            </div>
+            <p class="text-xs text-stone-700 mt-1 leading-relaxed">${item.message}</p>
+            <p class="text-[10px] text-stone-400 mt-1.5">${item.type} • ${item.time}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function clearInboxHistory() {
+      inboxHistory = [];
+      localStorage.removeItem('paaji_inbox_history');
+      renderInbox();
+      showToast("🗑️ Beizzati log cleared!");
+    }
+
+    function updateStatsBar() {
+      document.getElementById('totalProfilesStat').textContent = allProfiles.length;
+      document.getElementById('rejectionStat').textContent = rejectionCount;
+    }
+
+    function copyTextToClipboard(text) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast("📋 Copied! Paste in your office chat to roast Amrik 😂");
+      } catch (err) {
+        showToast("⚠️ Could not copy automatically.");
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastBox');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2800);
+    }
+  </script>
+</body>
+</html>
